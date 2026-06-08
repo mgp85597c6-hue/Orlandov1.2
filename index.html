@@ -1,0 +1,2555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0a1f33">
+<title>Jack & Ebony · Orlando 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#2a1156;
+  --navy-2:#3a1a6e;
+  --deep:#160630;
+  --purple:#6a2cc4;
+  --purple-lt:#9b5de5;
+  --magenta:#c4399a;
+  --teal:#2bb7d6;
+  --teal-dk:#1a8aa8;
+  --gold:#f7c948;
+  --coral:#ff6b9d;
+  --sun:#ffd96b;
+  --paper:#fbf7ef;
+  --paper-2:#f3ebdc;
+  --ink:#231041;
+  --ink-soft:#5a4a72;
+  --line:rgba(42,17,86,.10);
+  --shadow:0 10px 30px -12px rgba(22,6,48,.40);
+  --shadow-lg:0 24px 60px -20px rgba(22,6,48,.50);
+  --r:20px;
+  --r-sm:14px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+  --safe-t:env(safe-area-inset-top,0px);
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{
+  font-family:'Outfit',-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  overscroll-behavior-y:none;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+}
+.app{max-width:520px;margin:0 auto;min-height:100%;position:relative;background:var(--paper)}
+
+/* ---------- HERO / HEADER ---------- */
+.hero{
+  position:relative;
+  padding:calc(var(--safe-t) + 32px) 22px 74px;
+  background:
+    radial-gradient(90% 70% at 85% -5%, rgba(247,201,72,.32), transparent 50%),
+    radial-gradient(120% 110% at 8% 0%, rgba(196,57,154,.42), transparent 52%),
+    radial-gradient(140% 130% at 50% 120%, rgba(43,183,214,.30), transparent 55%),
+    linear-gradient(165deg,#3a1a6e 0%,#2a1156 45%,#160630 100%);
+  color:var(--paper);
+  overflow:hidden;
+}
+/* twinkling stars layer */
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:
+    radial-gradient(1.5px 1.5px at 18% 22%, rgba(255,255,255,.9), transparent),
+    radial-gradient(1.5px 1.5px at 68% 14%, rgba(255,255,255,.7), transparent),
+    radial-gradient(2px 2px at 42% 32%, rgba(255,217,107,.9), transparent),
+    radial-gradient(1px 1px at 88% 40%, rgba(255,255,255,.8), transparent),
+    radial-gradient(1.5px 1.5px at 30% 8%, rgba(255,255,255,.6), transparent),
+    radial-gradient(1px 1px at 78% 26%, rgba(255,217,107,.8), transparent),
+    radial-gradient(1.5px 1.5px at 12% 46%, rgba(255,255,255,.5), transparent);
+  animation:twinkle 4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.45}50%{opacity:.95}}
+/* castle silhouette */
+.hero .castle{position:absolute;right:14px;bottom:-2px;font-size:96px;opacity:.16;line-height:1;filter:drop-shadow(0 0 12px rgba(255,217,107,.3))}
+.hero .palm{position:absolute;left:-22px;bottom:-14px;font-size:88px;opacity:.13;transform:rotate(-8deg)}
+.hero .sun-deco{position:absolute;right:-40px;top:-30px;width:180px;height:180px;border-radius:50%;
+  background:radial-gradient(circle,rgba(247,201,72,.40),transparent 68%);filter:blur(8px)}
+.eyebrow{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:700;opacity:.95;position:relative;z-index:2}
+.eyebrow .spark{filter:drop-shadow(0 0 6px rgba(247,201,72,.6))}
+.hero h1{font-family:'Fraunces',serif;font-weight:900;font-size:40px;line-height:.98;margin:10px 0 6px;letter-spacing:-.5px;position:relative;z-index:2;
+  text-shadow:0 2px 24px rgba(155,93,229,.5)}
+.hero h1 .amp{color:var(--gold);font-style:italic;font-weight:600;filter:drop-shadow(0 0 10px rgba(247,201,72,.5))}
+.hero .sub{font-size:14px;color:rgba(251,247,239,.82);font-weight:400;position:relative;z-index:2}
+.hero .meta-row{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap;position:relative;z-index:2}
+.chip{background:rgba(255,255,255,.12);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22);
+  padding:7px 12px;border-radius:100px;font-size:11.5px;font-weight:500;display:flex;align-items:center;gap:6px}
+.chip b{color:var(--gold);font-weight:700}
+
+/* countdown */
+.count{position:absolute;right:20px;top:calc(var(--safe-t) + 26px);text-align:center;background:rgba(255,255,255,.08);
+  border:1px solid rgba(251,247,239,.18);border-radius:16px;padding:10px 14px;backdrop-filter:blur(8px)}
+.count .n{font-family:'Fraunces',serif;font-size:26px;font-weight:700;line-height:1;color:var(--gold)}
+.count .l{font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.8;margin-top:3px}
+
+/* ---------- SEGMENT NAV ---------- */
+.segwrap{position:sticky;top:0;z-index:40;background:rgba(251,247,239,.86);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);padding:10px 0;margin-top:-46px;border-radius:26px 26px 0 0;padding-top:18px}
+.seg{display:flex;gap:6px;overflow-x:auto;padding:0 16px 2px;scrollbar-width:none}
+.seg::-webkit-scrollbar{display:none}
+.seg button{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 15px;border-radius:100px;font-family:'Outfit';font-size:13px;font-weight:600;white-space:nowrap;
+  transition:.18s;display:flex;align-items:center;gap:6px}
+.seg button.on{background:var(--navy);color:var(--paper);border-color:var(--navy);box-shadow:var(--shadow)}
+.seg button .dot{width:6px;height:6px;border-radius:50%;background:var(--teal)}
+.seg button.on .dot{background:var(--sun)}
+
+/* ---------- MAIN ---------- */
+main{padding:18px 16px calc(120px + var(--safe-b))}
+
+/* day strip */
+.daystrip{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none;margin-bottom:8px}
+.daystrip::-webkit-scrollbar{display:none}
+.dchip{flex:0 0 auto;width:58px;text-align:center;padding:10px 4px;border-radius:16px;background:#fff;
+  border:1px solid var(--line);transition:.15s}
+.dchip.on{background:linear-gradient(160deg,var(--teal),var(--teal-dk));color:#fff;border-color:transparent;box-shadow:var(--shadow)}
+.dchip .dow{font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;font-weight:600}
+.dchip.on .dow{opacity:.85}
+.dchip .dnum{font-family:'Fraunces',serif;font-size:20px;font-weight:700;line-height:1.1;margin-top:1px}
+.dchip .demo{font-size:13px;margin-top:1px}
+
+/* ---------- DAY CARD ---------- */
+.daycard{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;margin-bottom:16px;
+  border:1px solid var(--line);animation:rise .4s ease}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.dc-head{padding:20px 20px 16px;position:relative;color:#fff;overflow:hidden}
+.dc-head .bg{position:absolute;inset:0;opacity:.92}
+.dc-head .glow{position:absolute;right:-26px;top:-26px;font-size:96px;opacity:.16}
+.dc-head .inner{position:relative;z-index:2}
+.dc-head .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;opacity:.85}
+.dc-head h2{font-family:'Fraunces',serif;font-size:25px;font-weight:700;line-height:1.04;margin:5px 0 8px}
+.dc-head .hrs{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.18);
+  border:1px solid rgba(255,255,255,.25);padding:5px 11px;border-radius:100px;font-size:12px;font-weight:500}
+.dc-head .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.dc-head .tag{background:rgba(0,0,0,.18);padding:4px 9px;border-radius:8px;font-size:10.5px;font-weight:600;letter-spacing:.02em}
+
+/* tabs inside card */
+.tabs{display:flex;gap:4px;padding:12px 14px 0;background:#fff}
+.tabs button{flex:1;padding:9px 4px;border:none;background:var(--paper-2);color:var(--ink-soft);
+  font-family:'Outfit';font-weight:600;font-size:12.5px;border-radius:12px 12px 0 0;transition:.15s;
+  display:flex;align-items:center;justify-content:center;gap:5px}
+.tabs button.on{background:var(--navy);color:#fff}
+.tabbody{padding:16px 18px 20px}
+
+/* timeline */
+.tl{position:relative;padding-left:20px}
+.tl::before{content:"";position:absolute;left:4px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--teal),var(--gold))}
+.ev{position:relative;padding:0 0 16px 4px}
+.ev:last-child{padding-bottom:0}
+.ev::before{content:"";position:absolute;left:-20px;top:4px;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--teal)}
+.ev.gold::before{border-color:var(--gold)}
+.ev.coral::before{border-color:var(--coral)}
+.ev .t{font-size:11.5px;font-weight:700;color:var(--teal-dk);letter-spacing:.03em}
+.ev.gold .t{color:#c98a0a}
+.ev.coral .t{color:#d8493d}
+.ev .title{font-weight:600;font-size:15px;margin:1px 0 2px;color:var(--ink)}
+.ev .desc{font-size:13px;color:var(--ink-soft);line-height:1.45}
+.ev .pin{font-size:11.5px;color:var(--ink-soft);margin-top:3px;display:inline-flex;align-items:center;gap:4px;font-weight:500}
+
+/* dining block */
+.meal{display:flex;gap:12px;padding:13px;border:1px solid var(--line);border-radius:var(--r-sm);margin-bottom:10px;background:var(--paper)}
+.meal:last-child{margin-bottom:0}
+.meal .ic{flex:0 0 42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;
+  background:linear-gradient(150deg,var(--sun),var(--gold))}
+.meal .mb{flex:1;min-width:0}
+.meal .ml{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);font-weight:700}
+.meal .mn{font-weight:600;font-size:15px;margin:1px 0 2px}
+.meal .mn .res{display:inline-block;margin-left:6px;font-size:9.5px;background:var(--teal);color:#fff;padding:2px 7px;
+  border-radius:6px;font-weight:700;letter-spacing:.04em;vertical-align:middle}
+.meal .mn .sug{display:inline-block;margin-left:6px;font-size:9.5px;background:var(--paper-2);color:var(--ink-soft);
+  padding:2px 7px;border-radius:6px;font-weight:700;letter-spacing:.04em;vertical-align:middle}
+.meal .md{font-size:12.5px;color:var(--ink-soft);line-height:1.4}
+
+/* route */
+.route-stop{display:flex;gap:14px;margin-bottom:6px}
+.route-stop .lr{display:flex;flex-direction:column;align-items:center;flex:0 0 24px}
+.route-stop .node{width:14px;height:14px;border-radius:50%;background:var(--navy);border:3px solid var(--paper);box-shadow:0 0 0 2px var(--navy)}
+.route-stop.end .node{background:var(--coral);box-shadow:0 0 0 2px var(--coral)}
+.route-stop .seg-line{width:2px;flex:1;background:var(--line);margin:3px 0;min-height:14px}
+.route-stop .rc{flex:1;padding-bottom:6px}
+.route-stop .rname{font-weight:600;font-size:14.5px}
+.route-stop .raddr{font-size:11.5px;color:var(--ink-soft)}
+.leg{margin:2px 0 10px 38px;padding:10px 12px;background:var(--paper);border:1px dashed var(--line);border-radius:12px}
+.leg .lh{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px}
+.leg .lh .road{font-weight:700;color:var(--navy)}
+.leg .lh .time{color:var(--ink-soft);font-weight:600;white-space:nowrap}
+.leg .toll{margin-top:6px;display:flex;align-items:center;gap:6px;font-size:11.5px}
+.leg .toll .badge{font-weight:700;padding:2px 8px;border-radius:7px;font-size:10.5px}
+.leg .toll .badge.has{background:#fff2d6;color:#9a6a00}
+.leg .toll .badge.free{background:#dcf5ee;color:#0a7a63}
+.leg .toll span{color:var(--ink-soft)}
+.toll-note{font-size:11px;color:var(--ink-soft);margin-top:8px;line-height:1.4;padding:9px 11px;background:#fff8ec;border-radius:10px;border:1px solid #f5e3bf}
+.maplink{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:12.5px;font-weight:600;color:var(--teal-dk);
+  text-decoration:none;background:#dcf5ee;padding:8px 13px;border-radius:100px}
+
+/* budget */
+.bud-total{text-align:center;padding:14px;background:linear-gradient(150deg,var(--navy),var(--navy-2));border-radius:var(--r-sm);color:#fff;margin-bottom:14px}
+.bud-total .bl{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.7;font-weight:600}
+.bud-total .bn{font-family:'Fraunces',serif;font-size:32px;font-weight:700;margin-top:2px}
+.bud-total .bn .cur{font-size:18px;opacity:.7;font-weight:600}
+.bud-total .bsub{font-size:11px;opacity:.6;margin-top:2px}
+.budrow{display:flex;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line)}
+.budrow:last-child{border-bottom:none}
+.budrow .bic{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:17px;background:var(--paper-2)}
+.budrow .bt{flex:1}
+.budrow .bt .bn2{font-weight:600;font-size:14px}
+.budrow .bt .bd{font-size:11.5px;color:var(--ink-soft)}
+.budrow .bv{font-family:'Fraunces',serif;font-weight:600;font-size:16px;white-space:nowrap}
+.tipbox{margin-top:12px;font-size:11.5px;color:var(--ink-soft);background:var(--paper);border-radius:12px;padding:11px 13px;line-height:1.5;border:1px solid var(--line)}
+.tipbox b{color:var(--ink)}
+
+/* info / logistics tab generic */
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}
+.info-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px}
+.info-card.full{grid-column:1/-1}
+.info-card .il{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);font-weight:700}
+.info-card .iv{font-weight:600;font-size:14px;margin-top:3px;word-break:break-word}
+.info-card .iv.mono{font-family:ui-monospace,Menlo,monospace;letter-spacing:.04em;font-size:13.5px;color:var(--teal-dk)}
+.info-card .ix{font-size:11.5px;color:var(--ink-soft);margin-top:2px}
+
+/* empty / rest */
+.rest-banner{text-align:center;padding:22px 16px;background:linear-gradient(150deg,#dcf5ee,#fff);border-radius:var(--r-sm);border:1px dashed var(--teal)}
+.rest-banner .e{font-size:34px}
+.rest-banner .rt{font-family:'Fraunces',serif;font-weight:600;font-size:18px;margin-top:6px}
+.rest-banner .rd{font-size:13px;color:var(--ink-soft);margin-top:4px}
+
+/* ---------- OVERVIEW PAGE ---------- */
+.ov-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px;margin-bottom:14px;position:relative;overflow:hidden;animation:rise .4s ease both}
+.ov-card.accent::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--accent,var(--purple))}
+.ov-card.accent{padding-left:22px}
+.ov-card h3{font-family:'Fraunces',serif;font-size:19px;font-weight:600;margin-bottom:4px;display:flex;align-items:center;gap:9px}
+.ov-card h3 .hicon{flex:0 0 34px;height:34px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:18px;
+  background:var(--hbg,linear-gradient(150deg,var(--purple-lt),var(--purple)));box-shadow:0 4px 12px -4px rgba(106,44,196,.5)}
+.ov-card .ovsub{font-size:12.5px;color:var(--ink-soft);margin-bottom:12px}
+/* hero panel — a full-bleed coloured intro at the top of a tab */
+.tabhero{position:relative;border-radius:var(--r);overflow:hidden;padding:22px 20px;margin-bottom:16px;color:#fff;box-shadow:var(--shadow-lg);animation:rise .4s ease both}
+.tabhero .thbg{position:absolute;inset:0;opacity:.96}
+.tabhero .thsheen{position:absolute;inset:0;background:radial-gradient(120% 90% at 85% -10%,rgba(255,255,255,.22),transparent 55%)}
+.tabhero .thglow{position:absolute;right:-18px;bottom:-22px;font-size:110px;opacity:.16;line-height:1}
+.tabhero .thin{position:relative;z-index:2}
+.tabhero .thkick{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:700;opacity:.85}
+.tabhero h2{font-family:'Fraunces',serif;font-weight:700;font-size:26px;line-height:1.02;margin:5px 0 6px;text-shadow:0 2px 18px rgba(0,0,0,.18)}
+.tabhero p{font-size:13px;opacity:.9;line-height:1.45;max-width:90%}
+.tabhero .thstats{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.tabhero .thstat{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:7px 11px;backdrop-filter:blur(6px)}
+.tabhero .thstat b{display:block;font-family:'Fraunces',serif;font-size:17px;font-weight:700;line-height:1}
+.tabhero .thstat span{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.flightrow{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.flightrow:last-child{border-bottom:none}
+.flightrow .fcode{font-family:'Fraunces',serif;font-weight:700;font-size:17px;color:var(--navy);flex:0 0 52px}
+.flightrow .froute{flex:1}
+.flightrow .froute .fr1{font-weight:600;font-size:13.5px;display:flex;align-items:center;gap:6px}
+.flightrow .froute .fr2{font-size:11.5px;color:var(--ink-soft)}
+.flightrow .ftime{text-align:right;font-size:11.5px;color:var(--ink-soft);font-weight:500}
+.flightrow .ftime b{display:block;font-family:'Fraunces',serif;font-size:15px;color:var(--ink);font-weight:600}
+.refline{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+.refline:last-child{border-bottom:none}
+.refline .rk{color:var(--ink-soft);font-weight:500}
+.refline .rv{font-family:ui-monospace,Menlo,monospace;font-weight:600;color:var(--teal-dk);font-size:13px}
+.bigbudget{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.bigbudget .bb{background:var(--paper);border-radius:14px;padding:13px;border:1px solid var(--line)}
+.bigbudget .bb .bbl{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);font-weight:700}
+.bigbudget .bb .bbv{font-family:'Fraunces',serif;font-size:22px;font-weight:700;margin-top:3px}
+.legend{font-size:11.5px;color:var(--ink-soft);margin-top:10px;line-height:1.5}
+.tripflow{display:flex;flex-direction:column;gap:0}
+.tfrow{display:flex;gap:12px;align-items:flex-start;padding:7px 0}
+.tfrow .tfd{flex:0 0 46px;text-align:center}
+.tfrow .tfd .tfn{font-family:'Fraunces',serif;font-weight:700;font-size:16px;line-height:1}
+.tfrow .tfd .tfm{font-size:9.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft);font-weight:600}
+.tfrow .tfdot{flex:0 0 10px;height:10px;border-radius:50%;margin-top:5px}
+.tfrow .tft{flex:1;font-size:13.5px;font-weight:500;padding-bottom:2px}
+.tfrow .tft small{display:block;color:var(--ink-soft);font-size:11.5px;font-weight:400}
+.tfrow.editable{background:linear-gradient(90deg,rgba(155,93,229,.07),transparent);border-radius:12px;padding:8px 8px 9px;margin:1px 0}
+.tfrow .tft-wrap{flex:1;min-width:0}
+.flowedit{display:flex;gap:8px;align-items:center}
+.flowsub{font-size:11px;color:var(--ink-soft);margin-top:4px;font-weight:500}
+.dayselect{
+  -webkit-appearance:none;appearance:none;
+  font-family:'Outfit';font-size:13.5px;font-weight:600;color:var(--ink);
+  background:#fff url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'><path d='M2 4l4 4 4-4' stroke='%236a2cc4' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat right 11px center;
+  border:1.5px solid var(--purple-lt);border-radius:11px;padding:9px 30px 9px 12px;
+  box-shadow:0 2px 8px -3px rgba(106,44,196,.35);max-width:100%;
+}
+.flowselect{flex:1;min-width:0}
+.flowview{flex:0 0 auto;border:none;background:var(--paper-2);color:var(--purple);font-family:'Outfit';
+  font-weight:700;font-size:12px;padding:9px 12px;border-radius:11px;white-space:nowrap}
+.swapbar{display:flex;align-items:center;gap:10px;padding:12px 16px;background:linear-gradient(90deg,rgba(155,93,229,.10),rgba(196,57,154,.06));border-bottom:1px solid var(--line)}
+.swapbar .swl{font-size:12.5px;font-weight:700;color:var(--purple);white-space:nowrap}
+.swapbar .dayselect{flex:1}
+.planctl{margin-top:14px}
+/* currency quick reference */
+.curtable{border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden}
+.currow{display:flex;justify-content:space-between;padding:9px 14px;font-size:14px;border-bottom:1px solid var(--line)}
+.currow:last-child{border-bottom:none}
+.currow span:first-child{font-weight:600;color:var(--ink)}
+.currow span:last-child{color:var(--ink-soft);font-weight:500}
+.currow.curhead{background:var(--paper-2)}
+.currow.curhead span{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--ink-soft)}
+/* emergency rows */
+.emrow{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.emrow:last-child{border-bottom:none}
+.emlabel{font-size:13.5px;font-weight:600;flex:1;line-height:1.35}
+.emsub{font-size:11.5px;color:var(--ink-soft);font-weight:400;margin-top:2px}
+.emnum{flex:0 0 auto;font-family:'Fraunces',serif;font-weight:700;font-size:15px;color:var(--teal-dk);text-decoration:none;white-space:nowrap;text-align:right}
+.emnum.static{color:var(--ink-soft);font-size:12px;font-family:'Outfit';font-weight:600;max-width:120px;white-space:normal}
+/* today badge on day chip */
+.dchip{position:relative}
+.dchip.today{outline:2px solid var(--gold);outline-offset:1px}
+.dchip .todaytag{position:absolute;top:-8px;left:50%;transform:translateX(-50%);background:var(--gold);color:#3a1a6e;
+  font-size:7.5px;font-weight:800;letter-spacing:.06em;padding:1px 5px;border-radius:6px;white-space:nowrap}
+/* spend tracker (day budget tab) */
+.spendtrack{margin-top:18px}
+.spendbox{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px}
+.spendlabel{font-size:12px;font-weight:600;color:var(--ink-soft);display:block;margin-bottom:8px}
+.spendinput{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--purple-lt);border-radius:12px;padding:4px 12px}
+.spendinput .spendcur{font-family:'Fraunces',serif;font-weight:700;font-size:20px;color:var(--purple)}
+.spendinput input{flex:1;border:none;outline:none;font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:var(--ink);background:transparent;padding:8px 0;width:100%}
+.spendcompare{margin-top:10px;font-size:13px;font-weight:600}
+.cmpunder{color:#0a7a63}
+.cmpover{color:#c0392b}
+.cmpneutral{color:var(--ink-soft);font-weight:500}
+/* spend progress bar (overview) */
+.spendbar{height:12px;background:var(--paper-2);border-radius:100px;overflow:hidden;margin:12px 0 4px}
+.spendbarfill{height:100%;background:linear-gradient(90deg,var(--teal),var(--gold));border-radius:100px;transition:width .4s}
+/* rides & shows */
+.parkpills,.thrillfilter{display:flex;gap:7px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none}
+.parkpills::-webkit-scrollbar,.thrillfilter::-webkit-scrollbar{display:none}
+.parkpill,.tf{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  font-family:'Outfit';font-weight:600;font-size:12.5px;padding:8px 13px;border-radius:100px;white-space:nowrap}
+.parkpill.on,.tf.on{color:#fff;border-color:transparent;box-shadow:var(--shadow)}
+.rideslegend{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;color:var(--ink-soft);padding:0 4px 12px;font-weight:500}
+.ridegrouphead{display:flex;align-items:center;gap:8px;font-weight:700;font-size:13.5px;margin:14px 0 6px;color:var(--ink)}
+.ridegrouphead .tdot{width:10px;height:10px;border-radius:50%}
+.ridegrouphead .gcount{margin-left:auto;font-size:11px;color:var(--ink-soft);background:var(--paper-2);padding:2px 8px;border-radius:8px}
+.ride{display:flex;gap:11px;align-items:flex-start;padding:10px 2px;border-bottom:1px solid var(--line)}
+.ride:last-child{border-bottom:none}
+.ride .rbox{width:22px;height:22px;border-radius:7px;border:2px solid var(--teal);flex:0 0 22px;display:flex;
+  align-items:center;justify-content:center;font-size:13px;color:#fff;cursor:pointer;margin-top:1px}
+.ride.done .rbox{background:var(--teal)}
+.ride.done .rn{text-decoration:line-through;color:var(--ink-soft);opacity:.7}
+.ride.closed{opacity:.55}
+.ride.closed .rbox{border-color:var(--ink-soft);cursor:default}
+.ride .rinfo{flex:1;min-width:0}
+.ride .rn{font-weight:600;font-size:14px;line-height:1.3}
+.ride .rd{font-size:11.5px;color:var(--ink-soft);margin-top:1px}
+.rf{font-size:11px;margin-left:3px}
+.showrow{display:flex;gap:11px;align-items:flex-start;padding:11px 2px;border-bottom:1px solid var(--line)}
+.showrow:last-child{border-bottom:none}
+.showrow .showic{flex:0 0 30px;height:30px;border-radius:9px;background:var(--paper-2);display:flex;align-items:center;justify-content:center;font-size:15px}
+.showrow .sn{font-weight:600;font-size:14px}
+.showrow .sd{font-size:11.5px;color:var(--ink-soft);margin-top:1px}
+.sopen{display:inline-block;font-size:9.5px;background:#dcf5ee;color:#0a7a63;padding:2px 7px;border-radius:6px;font-weight:700;vertical-align:middle;margin-left:5px}
+.sclosed{display:inline-block;font-size:9.5px;background:#ffe0e0;color:#b02020;padding:2px 7px;border-radius:6px;font-weight:700;vertical-align:middle;margin-left:5px}
+.flowactions,.swapactions{display:flex;gap:8px;margin-top:7px}
+.savebtn{flex:1;border:none;background:linear-gradient(135deg,var(--teal),var(--teal-dk));color:#fff;
+  font-family:'Outfit';font-weight:700;font-size:13px;padding:10px;border-radius:11px;box-shadow:0 3px 10px -3px rgba(26,138,168,.5)}
+.cancelbtn{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  font-family:'Outfit';font-weight:600;font-size:13px;padding:10px 14px;border-radius:11px}
+.swapactions{padding:0 16px 12px}
+.swapnote{padding:0 16px 12px;font-size:12px;color:var(--ink-soft)}
+.swapnote .unlink,.flowsub .unlink{color:var(--purple);font-weight:700;text-decoration:underline;cursor:pointer}
+.tfrow.pending{background:linear-gradient(90deg,rgba(43,183,214,.16),transparent);border-radius:12px;padding:8px;outline:1.5px solid var(--teal)}
+.tfrow.soft{background:linear-gradient(90deg,rgba(247,201,72,.14),transparent);border-radius:12px;padding:8px}
+.flowsub.soft{color:#9a6a00;font-weight:600}
+.pendhint{background:#e0f6fb;border:1px solid #a9e2ee;border-radius:12px;padding:11px 13px;font-size:12px;color:#0a6a82;line-height:1.45;margin-bottom:10px}
+.resetbtn.light{border-color:var(--gold);color:#9a6a00;margin-bottom:8px}
+.resetbtn{width:100%;border:1.5px dashed var(--purple-lt);background:transparent;color:var(--purple);
+  font-family:'Outfit';font-weight:700;font-size:13px;padding:11px;border-radius:12px;transition:.15s}
+.resetbtn:active{background:rgba(155,93,229,.1)}
+.balwarn{background:#fff4e0;border:1px solid #f3d28a;border-radius:12px;padding:11px 13px;font-size:12px;
+  color:#8a5a00;line-height:1.45;margin-bottom:10px}
+
+/* checklist */
+.check{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid var(--line)}
+.check:last-child{border-bottom:none}
+.check .box{width:22px;height:22px;border-radius:7px;border:2px solid var(--teal);flex:0 0 22px;display:flex;
+  align-items:center;justify-content:center;transition:.15s;cursor:pointer;font-size:13px;color:#fff}
+.check.done .box{background:var(--teal)}
+.check .ct{font-size:13.5px;transition:.15s;flex:1}
+.check.done .ct{text-decoration:line-through;color:var(--ink-soft);opacity:.65}
+
+footer{text-align:center;padding:8px 20px calc(20px + var(--safe-b));color:var(--ink-soft);font-size:11px}
+.weatherbar{display:flex;gap:8px;margin-top:14px}
+.wb{flex:1;background:rgba(255,255,255,.1);border:1px solid rgba(251,247,239,.16);border-radius:12px;padding:8px;text-align:center}
+.wb .we{font-size:18px}
+.wb .wt{font-size:10px;opacity:.8;margin-top:2px}
+.wb .wv{font-weight:600;font-size:12px}
+.section-label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);font-weight:700;margin:4px 2px 10px}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <header class="hero">
+    <div class="castle">🏰</div>
+    <div class="palm">🎢</div>
+    <div class="sun-deco"></div>
+    <div class="count"><div class="n" id="cd">–</div><div class="l">days to go</div></div>
+    <div class="eyebrow"><span class="spark">✦</span> The Most Magical Trip <span class="spark">✦</span></div>
+    <h1>Orlando <span class="amp">&</span><br>the Theme Parks</h1>
+    <div class="sub">Jack & Ebony · 4–20 September 2026 · Virgin Atlantic</div>
+    <div class="meta-row">
+      <div class="chip">🏝️ <b>15</b> nights</div>
+      <div class="chip">🎢 <b>10</b> parks</div>
+      <div class="chip">🏰 Disney · SeaWorld · Epic</div>
+      <div class="chip">🚗 Hertz hire</div>
+    </div>
+    <div class="weatherbar">
+      <div class="wb"><div class="we">⛅</div><div class="wt">Typical Sep</div><div class="wv">31–33°C</div></div>
+      <div class="wb"><div class="we">🌧️</div><div class="wt">PM storms</div><div class="wv">~50% days</div></div>
+      <div class="wb"><div class="we">💧</div><div class="wt">Humidity</div><div class="wv">High</div></div>
+      <div class="wb"><div class="we">🌅</div><div class="wt">Daylight</div><div class="wv">~7–7:30</div></div>
+    </div>
+  </header>
+
+  <div class="segwrap">
+    <div class="seg" id="seg"></div>
+  </div>
+
+  <main id="main"></main>
+
+  <footer>Built for Jack & Ebony · Hours, tolls & prices are 2026 estimates — confirm on park apps before each day · Tap the checkboxes on the Essentials, Rides and Disney Springs lists to tick things off</footer>
+</div>
+
+<script>
+/* =================== DATA =================== */
+const HOME="Holiday Inn Club Vacations, Orange Lake Resort, 8505 W Irlo Bronson Memorial Hwy, Kissimmee";
+
+const DAYS = [
+ /* ---------- FRI 4 ---------- */
+ {
+  date:"Fri 4 Sep", dow:"Fri", num:"4", emoji:"🚗",
+  actId:"travel-out", editable:false, intensity:0, kind:"travel",
+  title:"Travel to Manchester",
+  kicker:"Day 1 · Pre-flight night",
+  theme:"linear-gradient(150deg,#3a4a5e,#1c2733)",
+  glow:"🏨", hours:"Check-in from 3:00 PM",
+  tags:["Holiday Inn MAN T2","Airport parking"],
+  rest:false,
+  timeline:[
+    {t:"From 3:00 PM",cls:"",title:"Check in — Holiday Inn Manchester Airport T2",desc:"Settle in, relax before the early start. Self-park or use hotel parking tonight.",pin:"Holiday Inn, Manchester Airport Terminal 2"},
+    {t:"8:00 PM",cls:"gold",title:"Airport parking starts",desc:"Your booked airport parking window opens (runs until Sun 20 Sep, 11:00 AM). Drop the car at the parking provider per your booking.",pin:"Manchester Airport parking"},
+    {t:"Evening",cls:"",title:"Dinner & early night",desc:"Grab dinner at the hotel or nearby. Bags packed, passports & travel docs out, alarm set for an early lift to the terminal.",pin:""}
+  ],
+  meals:[
+    {label:"Dinner",ic:"🍽️",name:"Holiday Inn restaurant / bar",type:"sug",d:"Easiest option the night before a long-haul — no driving, early to bed."},
+    {label:"Or nearby",ic:"🍔",name:"Airport Hotel eateries",type:"sug",d:"Several chain options around the T2 hotel cluster if you fancy a change."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 1 hr 15 · ~65 mi",
+    stops:[
+      {name:"Home — Pontefract, West Yorkshire",addr:"Starting point"},
+      {name:"Holiday Inn Manchester Airport T2",addr:"Outwood Ln, Manchester M90 4HL"}
+    ],
+    legs:[
+      {road:"M62 W → M60 → M56 → Manchester Airport (T2)",time:"~1 hr 15",toll:"free",tollv:"No toll",note:"Standard motorway run; allow extra for Friday traffic round Manchester"}
+    ],
+    tollnote:"No tolls on the M62/M60/M56 route. Tonight you can self-park at the Holiday Inn; your booked airport parking window starts at 8 PM and runs until Sun 20 Sep, 11 AM — drop the car with the parking provider per your booking.",
+    maps:"https://www.google.com/maps/dir/Pontefract/Holiday+Inn+Manchester+Airport"
+  },
+  budget:{total:"£45",cur:"£",sub:"Pre-trip — most already paid",items:[
+    {ic:"⛽",n:"Fuel (home → MAN)",d:"~65 mi",v:"£12"},
+    {ic:"🍽️",n:"Dinner",d:"Two mains + drinks at the hotel",v:"£35"},
+    {ic:"🅿️",n:"Airport parking",d:"Already booked (ref saved separately)",v:"Paid"}
+  ],tip:"Keep your <b>airport parking reference</b> and the hotel booking handy on your phone (kept privately, not in this app). Most providers want the reg plate + reference on arrival."},
+  info:[
+    {l:"Hotel",v:"Holiday Inn Manchester Airport T2",x:"Check-in from 3:00 PM"},
+    {l:"Parking ref",v:"see your records",mono:false,x:"Fri 4 Sep 8PM → Sun 20 Sep 11AM"},
+    {l:"Holiday ref",v:"see your records",mono:false,x:"Booking reference"},
+    {l:"Virgin package",v:"see your records",mono:false,x:"Package holiday ref"}
+  ]
+ },
+
+ /* ---------- SAT 5 ---------- */
+ {
+  date:"Sat 5 Sep", dow:"Sat", num:"5", emoji:"🛬",
+  actId:"arrive", editable:false, intensity:2, kind:"travel",
+  title:"Fly Out & Arrive in Orlando",
+  kicker:"Day 2 · VS73 · Arrival",
+  theme:"linear-gradient(150deg,#1f6fb2,#0d3b66)",
+  glow:"🛫", hours:"VS73 12:10 → 16:10 local",
+  tags:["Hertz 5:10 PM","Grocery run","Check-in resort"],
+  rest:false,
+  timeline:[
+    {t:"Morning",cls:"",title:"To the terminal & check in for VS73",desc:"Arrive ~3 hrs early for long-haul. Bag drop, security, then relax airside before boarding.",pin:"Manchester Airport"},
+    {t:"12:10 PM",cls:"gold",title:"VS73 departs Manchester",desc:"Virgin Atlantic to Orlando MCO. ~9 hr flight; clocks go back 5 hrs (you 'gain' time).",pin:"MAN → MCO"},
+    {t:"4:10 PM",cls:"gold",title:"Land at Orlando (MCO) — local time",desc:"Immigration & baggage can take a while at MCO. Then head to the car rental centre.",pin:"Orlando International Airport"},
+    {t:"5:10 PM",cls:"coral",title:"Hertz car pick-up — A Side",desc:"Collect your pre-hired car from Hertz at the A-Side terminal. Set the sat-nav for the resort.",pin:"MCO Terminal A, Hertz"},
+    {t:"~6:30 PM",cls:"",title:"Grocery shop — Walmart / Target",desc:"Stock the self-catering apartment: breakfasts, snacks, water, drinks, sun cream. Both stores are on US-192 minutes from the resort.",pin:"Walmart Supercenter / Target, US-192"},
+    {t:"~8:00 PM",cls:"",title:"Check in — Orange Lake Resort",desc:"2-bed self-catering apartment for the next 14 nights. Unpack the essentials, fill the fridge, early night to beat jet lag.",pin:HOME}
+  ],
+  meals:[
+    {label:"In-flight",ic:"🛩️",name:"Virgin Atlantic meal service",type:"sug",d:"Lunch + a light second service included on VS73."},
+    {label:"Arrival dinner",ic:"🛒",name:"Easy groceries at the apartment",type:"sug",d:"After a long travel day, a simple fridge-stock dinner beats sitting in a restaurant — pizza, rotisserie chicken or deli from Walmart."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 35–45 min · ~30 mi",
+    stops:[
+      {name:"Orlando Int'l Airport (MCO) — Hertz A-Side",addr:"1 Jeff Fuqua Blvd"},
+      {name:"Walmart Supercenter (nearest to resort)",addr:"3500 Vineland Rd / W US-192 — closest Supercenter to Orange Lake"},
+      {name:"Orange Lake Resort",addr:HOME}
+    ],
+    legs:[
+      {road:"SR-417 Greeneway → I-4 W → US-192",time:"~30 min",toll:"has",tollv:"≈ $3.50–5.00",note:"Toll road — fastest from MCO"},
+      {road:"US-192 W to Walmart, then ~5 min to resort",time:"~10 min",toll:"free",tollv:"No toll",note:"The Walmart on W US-192 is the nearest Supercenter to Orange Lake — minutes from the gate"}
+    ],
+    tollnote:"Your Hertz car will have a toll transponder option (PlatePass) — Florida toll roads are largely cashless. Either accept Hertz's toll plan or note that unpaid tolls bill back with fees. SR-417 from MCO is the quick route in. The closest Walmart Supercenter to Orange Lake is on W US-192, just a few minutes from the resort entrance.",
+    maps:"https://www.google.com/maps/dir/Orlando+International+Airport/Walmart+Supercenter+Vineland+Rd+Kissimmee/Holiday+Inn+Club+Vacations+Orange+Lake+Resort"
+  },
+  budget:{total:"$130",cur:"$",sub:"Big grocery shop day",items:[
+    {ic:"🛒",n:"Groceries (2 wks starter)",d:"Breakfasts, snacks, drinks, cases of water, sun cream, basics",v:"$100"},
+    {ic:"🛣️",n:"Tolls from MCO",d:"SR-417 transponder",v:"$5"},
+    {ic:"🍕",n:"Easy dinner",d:"Deli / frozen / takeaway",v:"$25"}
+  ],tip:"Buy the bulk of your <b>water and breakfast items</b> on this first shop — it's far cheaper than buying daily at the parks. A case of water in the car each day saves a fortune. (No fuel needed today — the car's collected with a full tank.)"},
+  info:[
+    {l:"Outbound flight",v:"VS73",x:"MAN 12:10 → MCO 16:10 local"},
+    {l:"Car hire",v:"Hertz — A Side",x:"Pick-up 5:10 PM, 5 Sep"},
+    {l:"Resort",v:"Orange Lake Resort",x:"2-bed self-catering apartment"},
+    {l:"Stay length",v:"14 nights",x:"Until 19 Sep"}
+  ]
+ },
+
+ /* ---------- SUN 6 ---------- */
+ {
+  date:"Sun 6 Sep", dow:"Sun", num:"6", emoji:"🌊",
+  actId:"typhoon", editable:false, intensity:2, kind:"water",
+  title:"Typhoon Lagoon",
+  kicker:"Day 3 · Water park · FIXED",
+  theme:"linear-gradient(150deg,#13a3c4,#0a6e8c)",
+  glow:"🏄", hours:"Open ~10:00 AM – 5:00 PM",
+  tags:["FIXED — closes 8 Sep","Disney water park","Easy first day"],
+  rest:false,
+  fixed:true,
+  timeline:[
+    {t:"9:15 AM",cls:"",title:"Leave the resort",desc:"Short hop to Disney. Pack towels, water shoes, sun cream, a change of clothes. Lockers available to hire.",pin:HOME},
+    {t:"10:00 AM",cls:"gold",title:"Rope drop — Typhoon Lagoon",desc:"Get the surf pool, Crush 'n' Gusher & Castaway Creek lazy river in before it gets busy. Grab a chair early in the shade.",pin:"Disney's Typhoon Lagoon"},
+    {t:"12:30 PM",cls:"",title:"Lunch at Leaning Palms",desc:"In-park quick service — burgers, wraps, pizza. Keeps you on-site and rehydrated.",pin:"Typhoon Lagoon"},
+    {t:"Afternoon",cls:"",title:"Slides + lazy river chill",desc:"Humunga Kowabunga drops, Miss Adventure Falls, then float Castaway Creek. Watch for afternoon storm — they often clear quickly.",pin:""},
+    {t:"~4:30 PM",cls:"",title:"Head back to dry off",desc:"Easy first full day — back to the resort to rest before dinner.",pin:HOME},
+    {t:"7:00 PM",cls:"coral",title:"Dinner — CiCi's Pizza",desc:"Relaxed, casual all-you-can-eat pizza buffet — perfect low-effort first-night-out dinner near the resort on US-192.",pin:"CiCi's Pizza, US-192 Kissimmee"}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🥐",name:"At the apartment",type:"sug",d:"Self-catered — fuel up before a water-park day, save money."},
+    {label:"Or out",ic:"🧇",name:"IHOP or Waffle House (US-192)",type:"sug",d:"Classic American breakfast on US-192 near the resort — a fun first-morning treat, since Typhoon Lagoon doesn't open until 10am."},
+    {label:"Lunch",ic:"🍔",name:"Leaning Palms (in park)",type:"sug",d:"Quick-service burgers & wraps inside Typhoon Lagoon."},
+    {label:"Dinner",ic:"🍕",name:"CiCi's Pizza",type:"sug",d:"Casual pizza buffet on US-192 — an easy, cheap win after a sun-soaked day. On your wishlist & makes sense near the resort."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 20–25 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"Disney's Typhoon Lagoon",addr:"Buena Vista Dr, Lake Buena Vista"},
+      {name:"CiCi's Pizza (US-192)",addr:"Kissimmee, US-192"}
+    ],
+    legs:[
+      {road:"US-192 E → World Dr / Buena Vista Dr",time:"~20 min",toll:"free",tollv:"No toll",note:"All within Disney property — free roads"},
+      {road:"Back via US-192 to CiCi's",time:"~15 min",toll:"free",tollv:"No toll",note:"Surface roads"}
+    ],
+    tollnote:"Everything inside Walt Disney World property is toll-free. No tolls needed today — just keep to US-192 and Disney's internal roads.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/Disney's+Typhoon+Lagoon"
+  },
+  budget:{total:"$80",cur:"$",sub:"Parking is free for water parks",items:[
+    {ic:"🅿️",n:"Parking",d:"Free at Disney water parks",v:"$0"},
+    {ic:"🔒",n:"Locker hire",d:"Optional — keep valuables safe",v:"$10–15"},
+    {ic:"🍔",n:"Lunch in park",d:"2 quick-service meals + drinks",v:"$35–45"},
+    {ic:"🍕",n:"Dinner — CiCi's",d:"2 buffets + drinks",v:"$20–28"},
+    {ic:"💵",n:"Tips",d:"Counter service — round up only",v:"$3–5"}
+  ],tip:"Bring your own towels and a refillable water bottle from the apartment. Disney water-park food is pricey — a big breakfast at the room means you only need one in-park meal."},
+  info:[
+    {l:"Why today",v:"Closes 8 Sep",x:"Last chance before seasonal closure"},
+    {l:"Type",v:"Water park",x:"Swimwear, towels, water shoes"},
+    {l:"Parking",v:"Free",x:"Disney water parks"},
+    {l:"Tip",v:"Arrive early",x:"Shaded chairs go fast"}
+  ]
+ },
+
+ /* ---------- MON 7 ---------- */
+ {
+  date:"Mon 7 Sep", dow:"Mon", num:"7", emoji:"🐬",
+  actId:"discovery", editable:false, intensity:2, kind:"leisure",
+  title:"Discovery Cove",
+  kicker:"Day 4 · All-inclusive day · FIXED",
+  theme:"linear-gradient(150deg,#1aa6a0,#0a6b66)",
+  glow:"🐠", hours:"Reservation day · ~9:00 AM – 5:30 PM",
+  tags:["FIXED — booked","No dolphin swim","Food & drink included"],
+  rest:false,
+  fixed:true,
+  timeline:[
+    {t:"8:00 AM",cls:"",title:"Leave for Discovery Cove",desc:"Reserved-entry park near SeaWorld. Bring photo ID for your reservation. They provide towels, wetsuit/vest, lockers, sun cream (reef-safe) & snorkel gear.",pin:HOME},
+    {t:"9:00 AM",cls:"gold",title:"Arrive & check in",desc:"Relaxed pace — a tropical resort day. The Grand Reef snorkelling, freshwater oasis, lazy river & beaches are all yours.",pin:"Discovery Cove, Orlando"},
+    {t:"All day",cls:"",title:"Snorkel · lazy river · beaches",desc:"Even without the dolphin swim, there's the Grand Reef, aviary, and Explorer's Aviary. Breakfast & lunch are included in your admission.",pin:""},
+    {t:"~12:30 PM",cls:"",title:"Included lunch — Laguna Grill",desc:"Sit-down buffet included with admission — no extra cost. Alcohol & soft drinks also included all day.",pin:"Discovery Cove"},
+    {t:"~5:00 PM",cls:"",title:"Head back to resort",desc:"Unwind after a leisurely day. Quiet evening at the apartment.",pin:HOME},
+    {t:"7:30 PM",cls:"coral",title:"Dinner — Cheddar's Scratch Kitchen",desc:"From your wishlist — relaxed American comfort food, near International Drive on the way back from Discovery Cove. Great value, made-from-scratch.",pin:"Cheddar's Scratch Kitchen, 6109 Westwood Blvd (by SeaWorld)"}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🍳",name:"Included at Discovery Cove",type:"res",d:"Hot breakfast comes with admission — no need to eat first."},
+    {label:"Lunch",ic:"🥗",name:"Laguna Grill (included)",type:"res",d:"All-inclusive buffet lunch + drinks within the park."},
+    {label:"Dinner",ic:"🍗",name:"Cheddar's Scratch Kitchen",type:"sug",d:"On your list — the Cheddar's at 6109 Westwood Blvd is right by SeaWorld, a 2-min hop from Discovery Cove on the way home."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 30–35 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"Discovery Cove",addr:"6000 Discovery Cove Way, Orlando"},
+      {name:"Cheddar's Scratch Kitchen",addr:"6109 Westwood Blvd, Orlando (by SeaWorld)"}
+    ],
+    legs:[
+      {road:"US-192 → I-4 E → SR-528 / Central Florida Pkwy",time:"~30 min",toll:"has",tollv:"≈ $1.50–2.50",note:"Small toll possible via 528 — or stay on I-4 toll-free"},
+      {road:"Central FL Pkwy → I-Drive (dinner)",time:"~10 min",toll:"free",tollv:"No toll",note:"Local roads to dinner"}
+    ],
+    tollnote:"Discovery Cove sits by SeaWorld off I-4. You can do it toll-free on I-4, or shave time using SR-528 (small toll). Parking at Discovery Cove is FREE & included.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/Discovery+Cove+Orlando"
+  },
+  budget:{total:"$140",cur:"$",sub:"Most is included today",items:[
+    {ic:"🅿️",n:"Parking",d:"Free & included at Discovery Cove",v:"$0"},
+    {ic:"🍹",n:"Food & drink in park",d:"Included — even alcohol",v:"$0"},
+    {ic:"📸",n:"Photo package (optional)",d:"Island $109 / Adventure $179 / all-day photos",v:"$0–179"},
+    {ic:"🍗",n:"Dinner — Cheddar's",d:"2 mains + drinks",v:"$35–45"},
+    {ic:"💵",n:"Tips",d:"~18–20% at Cheddar's",v:"$7–9"}
+  ],tip:"Discovery Cove is genuinely all-inclusive — leave the wallet in the locker. The only real spends are an optional photo package (the non-dolphin packages run roughly <b>$109 Island / $179 Adventure</b>) and dinner. Reef-safe sun cream is provided free (regular cream isn't allowed)."},
+  info:[
+    {l:"Status",v:"Pre-booked",x:"Reservation required — bring ID"},
+    {l:"Dolphin swim",v:"Not selected",x:"Grand Reef & beaches instead"},
+    {l:"Included",v:"Food, drink, gear",x:"Towels, wetsuit, snorkel, lockers"},
+    {l:"Parking",v:"Free",x:""}
+  ]
+ },
+
+ /* ---------- TUE 8 ---------- */
+ {
+  date:"Tue 8 Sep", dow:"Tue", num:"8", emoji:"🎃",
+  actId:"mnsshp", editable:false, intensity:3, kind:"party",
+  title:"Resort Morning + Mickey's Not-So-Scary",
+  kicker:"Day 5 · Halloween party · FIXED PM",
+  theme:"linear-gradient(150deg,#6a3fb0,#3a1d6e)",
+  glow:"👻", hours:"Party 7:00 PM – 12:00 AM (Magic Kingdom)",
+  tags:["FIXED evening","Magic Kingdom","Rest morning"],
+  rest:false,
+  fixed:true,
+  timeline:[
+    {t:"Morning",cls:"",title:"Lie-in & resort time",desc:"You've earned it after two big days. Pool, breakfast on the balcony, maybe the resort's amenities. Save your energy — the party runs late.",pin:HOME},
+    {t:"12:30 PM",cls:"",title:"Light lunch at the apartment",desc:"Self-catered. Keep it light; you'll have party-night treats later.",pin:HOME},
+    {t:"2:00 PM",cls:"",title:"Rest / get costumes ready",desc:"Light costumes are welcome at MNSSHP for adults (rules apply). A short afternoon nap = late-night stamina.",pin:""},
+    {t:"3:00 PM",cls:"",title:"Drive to Magic Kingdom TTC",desc:"Leave by 3 PM to be in the park for 4. Allow ~25 min drive + 20–30 min for the parking → tram → monorail/ferry transfer.",pin:"Magic Kingdom, Walt Disney World"},
+    {t:"4:00 PM",cls:"gold",title:"In the park — party entry begins",desc:"Party-ticket holders are let in from 4 PM (the party officially starts at 7). Getting in early means you can enjoy the regular attractions with your party wristband before the evening events kick off.",pin:"Magic Kingdom"},
+    {t:"7:00 PM",cls:"gold",title:"Mickey's Not-So-Scary Halloween Party",desc:"The party proper: Boo-To-You parade, the Halloween fireworks spectacular, trick-or-treat candy stations, character meets in costume, and notably low crowds on the rides.",pin:"Magic Kingdom"},
+    {t:"~12:00 AM",cls:"coral",title:"Party ends — drive home",desc:"Magic Kingdom transport back to the car, then a quiet late drive home. Tomorrow is deliberately gentle.",pin:HOME}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🥞",name:"Relaxed at the apartment",type:"sug",d:"No rush — enjoy the morning."},
+    {label:"Lunch",ic:"🥪",name:"Light bite at the resort",type:"sug",d:"Self-catered, keep it light before the party."},
+    {label:"Dinner",ic:"🍴",name:"Eat in the park at the party",type:"sug",d:"Grab quick service inside Magic Kingdom + free trick-or-treat candy. No separate booking needed."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 25–30 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"Magic Kingdom (TTC parking)",addr:"Walt Disney World, Lake Buena Vista"}
+    ],
+    legs:[
+      {road:"US-192 E → World Dr N → Magic Kingdom",time:"~25 min",toll:"free",tollv:"No toll",note:"Disney internal roads — free"}
+    ],
+    tollnote:"All toll-free on Disney roads. Note: Magic Kingdom needs a parking + tram + monorail/ferry transfer, so add ~20–30 min from car park to the gates. Leave early.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/Magic+Kingdom+Park"
+  },
+  budget:{total:"$55",cur:"$",sub:"Party ticket pre-paid",items:[
+    {ic:"🎟️",n:"Party ticket",d:"MNSSHP — already in your package/tickets",v:"Paid"},
+    {ic:"🅿️",n:"Parking",d:"Disney theme-park parking",v:"$30"},
+    {ic:"🍿",n:"Snacks & treats",d:"Party-exclusive treats + a drink",v:"$15–30"},
+    {ic:"🍬",n:"Candy",d:"Trick-or-treat stations",v:"Free"},
+    {ic:"💵",n:"Tips",d:"Counter service",v:"$2–5"}
+  ],tip:"The free trick-or-treat candy is generous — bring a small bag. Party-exclusive treats and the parade/fireworks are the highlight. Hit popular rides during the parade for near-walk-on waits."},
+  info:[
+    {l:"Event",v:"MNSSHP",x:"Mickey's Not-So-Scary Halloween Party"},
+    {l:"Time",v:"7 PM – 12 AM",x:"Entry from 4 PM with party ticket"},
+    {l:"Venue",v:"Magic Kingdom",x:"Separately ticketed"},
+    {l:"Costumes",v:"Allowed",x:"Adult costume rules apply"}
+  ]
+ },
+
+ /* ---------- WED 9 ---------- */
+ {
+  date:"Wed 9 Sep", dow:"Wed", num:"9", emoji:"🏰",
+  actId:"magic", editable:true, intensity:5, kind:"bigpark",
+  title:"Magic Kingdom",
+  kicker:"Day 6 · The classic park",
+  theme:"linear-gradient(150deg,#e84393,#8e2d8a)",
+  glow:"🏰", hours:"Open ~9:00 AM – 10:00/11:00 PM",
+  tags:["The icons","Full day","Castle & fireworks"],
+  rest:false,
+  timeline:[
+    {t:"7:45 AM",cls:"",title:"Early start for the TTC",desc:"Magic Kingdom needs the parking → tram → monorail/ferry transfer, so leave early. Aim to be tapping in for opening. You saw it by night at the party — today's the full daytime experience.",pin:HOME},
+    {t:"9:00 AM",cls:"gold",title:"Rope drop the headliners",desc:"Go straight for Seven Dwarfs Mine Train, Tron Lightcycle Run (check virtual queue at 7AM), Space Mountain & Peter Pan's Flight before the queues build.",pin:"Magic Kingdom"},
+    {t:"11:30 AM",cls:"",title:"Work the lands",desc:"Pirates of the Caribbean, Haunted Mansion, Big Thunder Mountain, Jungle Cruise. Catch the Festival of Fantasy parade (~3 PM) if it's running.",pin:"Adventureland / Frontierland"},
+    {t:"1:00 PM",cls:"",title:"Lunch — Columbia Harbour House",desc:"Reliable quick service in Liberty Square (fish, chicken, salads). Or grab a classic Dole Whip in Adventureland.",pin:"Magic Kingdom"},
+    {t:"Afternoon",cls:"",title:"Fantasyland + storm break",desc:"Many Adventures of Winnie the Pooh, it's a small world, Mad Tea Party. Duck into the indoor rides (Mickey's PhilharMagic, the Tiki Room) during any afternoon downpour.",pin:""},
+    {t:"6:30 PM",cls:"",title:"Dinner in the park",desc:"Stay put — it's a full day already. Grab a relaxed bite in-park (Cosmic Ray's, The Plaza Restaurant, or Pinocchio Village Haus) so you're set for the evening fireworks.",pin:"Magic Kingdom"},
+    {t:"~9:00 PM",cls:"gold",title:"Fireworks over Cinderella Castle",desc:"End on the nighttime fireworks spectacular — unmissable, and the perfect finish to your Magic Kingdom day. Linger a few minutes afterwards to let the exit crowd thin.",pin:"Magic Kingdom"}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🥯",name:"At the apartment",type:"sug",d:"Eat before you go — the TTC transfer eats into the morning, so maximise rope-drop time."},
+    {label:"Or grab-and-go",ic:"☕",name:"Drive-thru on US-192",type:"sug",d:"If you'd rather not cook: Dunkin' or a Chick-fil-A biscuit on US-192 en route — quick and easy without losing rope-drop time."},
+    {label:"Lunch",ic:"🍤",name:"Columbia Harbour House (in park)",type:"sug",d:"Solid quick service in Liberty Square. Pecos Bill's in Frontierland is another good option."},
+    {label:"Dinner",ic:"🎆",name:"In-park — stay for fireworks",type:"sug",d:"A full day, so dine in-park and stay for the castle fireworks rather than driving out. Cosmic Ray's or The Plaza are easy picks."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 25 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"Magic Kingdom (TTC parking)",addr:"Walt Disney World, Lake Buena Vista"}
+    ],
+    legs:[
+      {road:"US-192 E → World Dr N → Magic Kingdom",time:"~25 min",toll:"free",tollv:"No toll",note:"Disney internal roads — free"}
+    ],
+    tollnote:"All toll-free on Disney property. Remember Magic Kingdom is the one park with the extra parking → tram → monorail/ferry transfer — add ~20–30 min from car park to the gates, so leave early.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/Magic+Kingdom+Park"
+  },
+  budget:{total:"$150",cur:"$",sub:"Full Disney park day",items:[
+    {ic:"🅿️",n:"Parking",d:"Disney theme-park parking",v:"$30"},
+    {ic:"🍤",n:"Lunch in park",d:"2 quick-service + drinks",v:"$40"},
+    {ic:"🎆",n:"Dinner in park",d:"2 quick-service + drinks",v:"$40"},
+    {ic:"🍦",n:"Snacks (Dole Whip!)",d:"Classic Magic Kingdom treats",v:"$15"},
+    {ic:"⚡",n:"Lightning Lane (optional)",d:"Skip lines on key rides",v:"$0–45"}
+  ],tip:"Check the app at 7 AM for the Tron Lightcycle Run virtual queue — it goes fast. Seven Dwarfs Mine Train is the longest-queuing ride, so make it your first or last of the day. Note: Carousel of Progress is closed for a refurbishment during your trip."},
+  info:[
+    {l:"Must-do",v:"Seven Dwarfs · Tron",x:"Plus Space Mountain"},
+    {l:"Parade",v:"Festival of Fantasy",x:"~3 PM (if running)"},
+    {l:"Transfer",v:"TTC + monorail/ferry",x:"Allow extra time"},
+    {l:"Dinner",v:"In-park + fireworks",x:"Stay — it's a long day"}
+  ]
+ },
+
+ /* ---------- THU 10 ---------- */
+ {
+  date:"Thu 10 Sep", dow:"Thu", num:"10", emoji:"🌌",
+  actId:"epic", editable:false, intensity:5, kind:"bigpark",
+  title:"Epic Universe",
+  kicker:"Day 7 · Universal's newest · FIXED",
+  theme:"linear-gradient(150deg,#7a2bd6,#3b1170)",
+  glow:"🐉", hours:"Open ~9:00 AM – 10:00 PM (Early entry ~8 AM)",
+  tags:["FIXED","5 worlds","Big headliner day"],
+  rest:false,
+  fixed:true,
+  timeline:[
+    {t:"7:15 AM",cls:"",title:"Early start — leave the resort",desc:"Epic Universe is the must-rope-drop park. Aim to be parked and at the gates for early entry / opening to beat the lines on the biggest rides.",pin:HOME},
+    {t:"8:00 AM",cls:"gold",title:"Early Park Admission",desc:"Hotel/early-entry guests in ~1 hr before open. Head straight for the Wizarding World (Ministry of Magic) or Super Nintendo World — the big draws.",pin:"Universal Epic Universe"},
+    {t:"All day",cls:"",title:"Five worlds to explore",desc:"Celestial Park hub, Super Nintendo World (Mario Kart, Donkey Kong), Wizarding World, How to Train Your Dragon — Isle of Berk, and Dark Universe. Consider Express Pass on a busy day.",pin:""},
+    {t:"1:00 PM",cls:"",title:"Lunch in-park",desc:"Eat in one of the themed lands — the food is part of the experience here (Toadstool Cafe, Das Stakehaus, etc.).",pin:"Epic Universe"},
+    {t:"Afternoon",cls:"",title:"Pace yourself + storm break",desc:"Use indoor rides / shows during any afternoon downpour. Re-ride favourites as evening crowds thin.",pin:""},
+    {t:"6:30 PM",cls:"coral",title:"Dinner inside the park",desc:"Stay in and eat in one of the immersive themed restaurants (the food is part of the Epic experience). The park's open until 10 PM, so dine in then ride into the evening — no need to leave and start dinner elsewhere at 10 PM.",pin:"Epic Universe"},
+    {t:"~9:30 PM",cls:"",title:"Head home",desc:"Big day done — rest day-ish tomorrow.",pin:HOME}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🍞",name:"Quick bite before leaving",type:"sug",d:"Eat at the apartment to maximise early-entry time."},
+    {label:"Lunch",ic:"🍄",name:"Toadstool Cafe / themed dining",type:"sug",d:"In-park — the immersive restaurants are a highlight at Epic."},
+    {label:"Dinner",ic:"🍽️",name:"In-park themed restaurant",type:"sug",d:"Dine inside Epic (Das Stakehaus, Atlantic, etc.) — the park's open till 10 PM, so no reason to head out late."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 25–30 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"Universal Epic Universe",addr:"Universal Blvd, Orlando"}
+    ],
+    legs:[
+      {road:"US-192 E → I-4 E → Universal Blvd → Epic Universe garage",time:"~25–30 min",toll:"free",tollv:"No toll",note:"I-4 is toll-free; allow extra at rush hour"}
+    ],
+    tollnote:"I-4 to Universal is toll-free but can be slow in rush hour — leaving early avoids both traffic and ride queues. Epic Universe parking is paid (see budget). SR-528/turnpike are alternatives if I-4 jams.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/Universal+Epic+Universe"
+  },
+  budget:{total:"$190",cur:"$",sub:"Big headliner day",items:[
+    {ic:"🅿️",n:"Parking",d:"Epic Universe parking",v:"$35"},
+    {ic:"🍽️",n:"Lunch in park",d:"2 themed quick/table service",v:"$50"},
+    {ic:"🍽️",n:"Dinner in park",d:"2 themed table service + drinks",v:"$60"},
+    {ic:"🛍️",n:"Merch",d:"Wand / Mario / Dragon souvenir",v:"$0–40"},
+    {ic:"💵",n:"Tips",d:"~18–20% on table service",v:"$25"}
+  ],tip:"Epic Universe is the one day where arriving for early entry truly pays off — the headliners (Mario Kart, Ministry of Magic) build huge queues fast. If it's busy, an Express Pass can be worth it. Themed food is excellent but adds up."},
+  info:[
+    {l:"Status",v:"FIXED — 10 Sep",x:"Your locked Epic Universe day"},
+    {l:"Worlds",v:"5 lands",x:"Nintendo, HP, Dragon, Dark, Celestial"},
+    {l:"Strategy",v:"Rope drop",x:"Early entry strongly advised"},
+    {l:"Parking",v:"Paid ($35)",x:"Universal garage"}
+  ]
+ },
+
+ /* ---------- FRI 11 ---------- */
+ {
+  date:"Fri 11 Sep", dow:"Fri", num:"11", emoji:"😌",
+  actId:"rest-db", editable:true, intensity:1, kind:"rest",
+  title:"Rest Day + Dave & Buster's",
+  kicker:"Day 8 · Halfway breather",
+  theme:"linear-gradient(150deg,#e08a3c,#b35a1a)",
+  glow:"🎯", hours:"Dave & Buster's ~11:00 AM – 12:00 AM",
+  tags:["Rest day","Games & arcade","Mid-trip reset"],
+  rest:false,
+  timeline:[
+    {t:"Morning",cls:"",title:"Proper rest morning",desc:"You're at the halfway point. Pool, lie-in, slow breakfast. Recharge the legs after Epic Universe.",pin:HOME},
+    {t:"Lunchtime",cls:"",title:"Lazy lunch at the resort",desc:"Self-catered or poolside. No schedule.",pin:HOME},
+    {t:"4:00 PM",cls:"gold",title:"Dave & Buster's (I-Drive)",desc:"From your wishlist — a few hours of arcade games, sports bar, and food. Grab a power card, win some tickets, relaxed fun out of the heat.",pin:"Dave & Buster's, I-Drive Orlando"},
+    {t:"7:00 PM",cls:"coral",title:"Dinner — Olive Garden",desc:"From your wishlist — endless breadsticks & salad, classic Italian comfort. There's an Olive Garden right on I-Drive, minutes from Dave & Buster's.",pin:"Olive Garden, I-Drive"},
+    {t:"Evening",cls:"",title:"Easy night home",desc:"Back to the resort. Big park days resume tomorrow.",pin:HOME}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🍳",name:"At the apartment",type:"sug",d:"No rush on a rest day."},
+    {label:"Or out",ic:"🥞",name:"Keke's Breakfast Cafe (Dr Phillips)",type:"sug",d:"Beloved local breakfast spot near I-Drive — pancakes, omelettes, fresh juice. A lovely lazy-morning treat before Dave & Buster's."},
+    {label:"Lunch",ic:"🥪",name:"Light bite / poolside",type:"sug",d:"Self-catered before heading to I-Drive."},
+    {label:"Dinner",ic:"🍝",name:"Olive Garden",type:"sug",d:"On your list — right by Dave & Buster's on I-Drive. Ideal pairing."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 25–30 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"Dave & Buster's (I-Drive)",addr:"8986 International Dr, Orlando"},
+      {name:"Olive Garden (I-Drive)",addr:"International Dr, Orlando"}
+    ],
+    legs:[
+      {road:"US-192 E → I-4 E → International Dr",time:"~25 min",toll:"free",tollv:"No toll",note:"Toll-free via I-4"},
+      {road:"I-Drive between venues",time:"~5 min",toll:"free",tollv:"No toll",note:"Both on/near I-Drive"}
+    ],
+    tollnote:"Both venues sit on International Drive — toll-free via I-4. I-Drive has plenty of paid surface lots / free venue parking. No tolls today.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/Dave+%26+Buster's+International+Drive+Orlando"
+  },
+  budget:{total:"$365",cur:"$",sub:"Games are the variable",items:[
+    {ic:"🅿️",n:"Parking",d:"Free at Dave & Buster's",v:"$0"},
+    {ic:"🎮",n:"Game play",d:"Power card credits for two",v:"$300"},
+    {ic:"🍝",n:"Dinner — Olive Garden",d:"2 mains + breadsticks + drinks",v:"$40–55"},
+    {ic:"🍹",n:"Drinks at D&B",d:"Optional bar round",v:"$0–20"},
+    {ic:"💵",n:"Tips",d:"~18–20%",v:"$8–11"}
+  ],tip:"Look for Dave & Buster's combo deals (eat + play packages) — often better value than buying credits separately. A great air-conditioned escape on a hot afternoon."},
+  info:[
+    {l:"Type",v:"Rest + arcade",x:"Mid-trip reset"},
+    {l:"Dave & Buster's",v:"I-Drive",x:"Games, food, sports bar"},
+    {l:"Dinner",v:"Olive Garden",x:"Next door on I-Drive"},
+    {l:"Vibe",v:"Low-key",x:"Bank energy for SeaWorld"}
+  ]
+ },
+
+ /* ---------- SAT 12 ---------- */
+ {
+  date:"Sat 12 Sep", dow:"Sat", num:"12", emoji:"🐋",
+  actId:"seaworld", editable:true, intensity:4, kind:"bigpark",
+  title:"SeaWorld Orlando",
+  kicker:"Day 9 · Coasters & animals",
+  theme:"linear-gradient(150deg,#1565c0,#0a3d7a)",
+  glow:"🐧", hours:"Open ~10:00 AM – 7:00 PM",
+  tags:["Coasters","Animal shows","I-Drive area"],
+  rest:false,
+  timeline:[
+    {t:"8:45 AM",cls:"",title:"Leave for SeaWorld",desc:"Get there for opening to ride the big coasters first. Mako, Kraken, Manta, Ice Breaker & Pipeline before queues build.",pin:HOME},
+    {t:"10:00 AM",cls:"gold",title:"Park open — hit the coasters",desc:"Knock out the thrill rides early, then ease into the animal exhibits, Expedition Odyssey and shows through the day.",pin:"SeaWorld Orlando"},
+    {t:"12:30 PM",cls:"",title:"Lunch in-park",desc:"Plenty of quick service; Waterway Grill or similar. Stay hydrated — it's hot and exposed.",pin:"SeaWorld"},
+    {t:"Afternoon",cls:"",title:"Shows, animals & re-rides",desc:"Penguin habitat, dolphin & sea lion presentations, manatee rehab. Cool off indoors during any afternoon storm.",pin:""},
+    {t:"6:30 PM",cls:"",title:"Leave SeaWorld",desc:"Short hop to dinner on I-Drive.",pin:""},
+    {t:"7:30 PM",cls:"coral",title:"Dinner — Señor Frog's (I-Drive)",desc:"From your wishlist — lively Mexican spot near SeaWorld/I-Drive. Fun, loud, margaritas. A fitting end to a high-energy coaster day, and an easy drive home afterwards.",pin:"Señor Frog's, I-Drive, Orlando"}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🥣",name:"At the apartment",type:"sug",d:"Fuel up — early coaster session ahead."},
+    {label:"Or out",ic:"☕",name:"Keke's or First Watch (I-Drive)",type:"sug",d:"If you fancy breakfast out, there are good brunch spots on the I-Drive side on the way to SeaWorld (10am open gives you time)."},
+    {label:"Lunch",ic:"🍗",name:"Waterway Grill (in park)",type:"sug",d:"In-park quick service; consider All-Day Dining if you'll graze."},
+    {label:"Dinner",ic:"🌶️",name:"Señor Frog's",type:"sug",d:"On your wishlist, right by SeaWorld on I-Drive. Alternative: Bahama Breeze next door if you fancy Caribbean instead."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 25–30 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"SeaWorld Orlando",addr:"7007 Sea World Dr, Orlando"},
+      {name:"I-Drive dinner",addr:"International Drive, Orlando"}
+    ],
+    legs:[
+      {road:"US-192 E → I-4 E → SeaWorld Dr (exit 71/72)",time:"~25 min",toll:"free",tollv:"No toll",note:"Toll-free via I-4; SR-528 optional"},
+      {road:"SeaWorld → I-Drive (dinner)",time:"~8 min",toll:"free",tollv:"No toll",note:"Local roads"}
+    ],
+    tollnote:"SeaWorld is just off I-4 near the 528 Beachline. Toll-free via I-4. Parking is paid at the gate (see budget). If I-4 is jammed, SR-528 (small toll) bypasses the worst.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/SeaWorld+Orlando"
+  },
+  budget:{total:"$140",cur:"$",sub:"Paid parking + food",items:[
+    {ic:"🅿️",n:"Parking",d:"SeaWorld parking",v:"$30"},
+    {ic:"🍔",n:"Lunch in park",d:"2 quick-service meals + drinks",v:"$35–45"},
+    {ic:"🍦",n:"Snacks / drinks",d:"Stay hydrated; treats",v:"$10–20"},
+    {ic:"🍤",n:"Dinner — I-Drive",d:"2 mains + drinks",v:"$40–55"},
+    {ic:"💵",n:"Tips",d:"~18–20% dinner",v:"$8–11"}
+  ],tip:"SeaWorld has little shade between coasters — bring hats, refillable water and sun cream. An All-Day Dining wristband can be worth it if you plan to graze across multiple meals."},
+  info:[
+    {l:"Highlights",v:"Mako · Manta · Kraken",x:"Plus Ice Breaker & Pipeline"},
+    {l:"Animals",v:"Penguins, dolphins",x:"Shows throughout the day"},
+    {l:"Parking",v:"Paid (~$30)",x:""},
+    {l:"Location",v:"Near I-Drive",x:"Easy dinner options"}
+  ]
+ },
+
+ /* ---------- SUN 13 ---------- */
+ {
+  date:"Sun 13 Sep", dow:"Sun", num:"13", emoji:"🌍",
+  actId:"epcot", editable:true, intensity:4, kind:"bigpark",
+  title:"EPCOT",
+  kicker:"Day 10 · World tour + Food & Wine",
+  theme:"linear-gradient(150deg,#5b3fa0,#2e1d63)",
+  glow:"🎆", hours:"Open ~9:00 AM – 9:00 PM",
+  tags:["Food & Wine Festival","Biergarten dinner","World Showcase"],
+  timeline:[
+    {t:"8:15 AM",cls:"",title:"Leave for EPCOT",desc:"Aim for opening. World Showcase now opens with the rest of the park (9 AM), so you can rope-drop Frozen Ever After in Norway or Remy's in France before the crowds — though the festival food booths don't open until 11 AM.",pin:HOME},
+    {t:"9:00 AM",cls:"gold",title:"Headliner rides first",desc:"Guardians of the Galaxy: Cosmic Rewind (grab a virtual queue at 7 AM in the app, or Lightning Lane), Test Track, Soarin' Across America, Frozen Ever After. The whole park is open from the off.",pin:"EPCOT"},
+    {t:"12:30 PM",cls:"",title:"Graze the Food & Wine Festival",desc:"September = EPCOT International Food & Wine Festival. Booths open ~11 AM — snack your way around the global stalls in World Showcase with small plates & drinks.",pin:"World Showcase"},
+    {t:"Afternoon",cls:"",title:"Tour the 11 country pavilions",desc:"Walk Mexico → Norway → China → Germany → Italy → USA → Japan → Morocco → France → UK → Canada. Shops, films, atmosphere.",pin:""},
+    {t:"6:30 PM",cls:"coral",title:"Dinner — Biergarten (Germany)",desc:"Your requested EPCOT dinner — Bavarian buffet with a live oompah band & communal tables in the Germany pavilion. Book via My Disney Experience if not already.",pin:"Biergarten Restaurant, Germany, EPCOT"},
+    {t:"9:00 PM",cls:"gold",title:"Luminous fireworks finale",desc:"Stay for the nighttime spectacular over World Showcase Lagoon before heading home.",pin:"EPCOT"}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🥐",name:"At the apartment",type:"sug",d:"Eat before you go to maximise rope-drop rides."},
+    {label:"Lunch",ic:"🍢",name:"Food & Wine festival booths",type:"sug",d:"Graze small plates around World Showcase — the festival is the highlight."},
+    {label:"Dinner",ic:"🍺",name:"Biergarten Restaurant",type:"res",d:"Your chosen EPCOT dinner — German buffet + live band. Reserve in My Disney Experience."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 20–25 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"EPCOT",addr:"200 Epcot Center Dr, Lake Buena Vista"}
+    ],
+    legs:[
+      {road:"US-192 E → I-4 E → Epcot Center Dr (SR-536)",time:"~22 min",toll:"free",tollv:"No toll",note:"Toll-free; Disney roads"}
+    ],
+    tollnote:"Toll-free on I-4 and Disney's internal roads. EPCOT has the closest car-park-to-gate walk of the Disney parks (plus the Skyliner if you fancy it from the International Gateway side).",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/EPCOT"
+  },
+  budget:{total:"$200",cur:"$",sub:"Festival snacking adds up",items:[
+    {ic:"🅿️",n:"Parking",d:"Disney theme-park parking",v:"$30"},
+    {ic:"🍢",n:"Food & Wine booths",d:"Small plates & drinks for two",v:"$45–70"},
+    {ic:"🍺",n:"Dinner — Biergarten",d:"Buffet for two (approx, pre-tax)",v:"$80–90"},
+    {ic:"🛍️",n:"Merch",d:"Festival merch / pin",v:"$0–25"},
+    {ic:"💵",n:"Tips",d:"Biergarten gratuity ~18–20%",v:"$15–18"}
+  ],tip:"Pace the Food & Wine drinks — those small pours add up fast in both £ and energy! Biergarten is a fixed-price buffet, so go hungry. A virtual queue for Cosmic Rewind drops at 7 AM & 1 PM in the app."},
+  info:[
+    {l:"Festival",v:"Food & Wine",x:"Running through September"},
+    {l:"Dinner",v:"Biergarten",x:"Germany pavilion — reserve ahead"},
+    {l:"Headliner",v:"Cosmic Rewind",x:"Virtual queue / Lightning Lane"},
+    {l:"Night show",v:"Luminous",x:"~9 PM over the lagoon"}
+  ]
+ },
+
+ /* ---------- MON 14 ---------- */
+ {
+  date:"Mon 14 Sep", dow:"Mon", num:"14", emoji:"❄️",
+  actId:"blizzard", editable:true, intensity:2, kind:"water",
+  title:"Blizzard Beach",
+  kicker:"Day 11 · Full water-park day",
+  theme:"linear-gradient(150deg,#2aa8d8,#0d6e96)",
+  glow:"⛷️", hours:"Open ~10:00 AM – 5:00 PM",
+  tags:["Disney water park","Full day","Medieval Times night"],
+  timeline:[
+    {t:"9:15 AM",cls:"",title:"Leave for Blizzard Beach",desc:"Disney's ski-resort-themed water park. Towels, water shoes, sun cream. Grab loungers early — a full day here, so claim a good shaded base.",pin:HOME},
+    {t:"10:00 AM",cls:"gold",title:"Rope drop the big slides",desc:"Summit Plummet (one of the tallest free-fall slides), Teamboat Springs raft ride, Slush Gusher, then float Cross Country Creek.",pin:"Disney's Blizzard Beach"},
+    {t:"12:30 PM",cls:"",title:"Lunch — Lottawatta Lodge",desc:"In-park quick service. Refuel & rehydrate without leaving.",pin:"Blizzard Beach"},
+    {t:"Afternoon",cls:"",title:"Full afternoon at the park",desc:"Work through the rest: Toboggan Racers, Runoff Rapids, Downhill Double Dipper, plus the Melt-Away Bay wave pool. Cool off in the lazy river and ride out any afternoon storm under cover.",pin:""},
+    {t:"~4:30 PM",cls:"",title:"Last slides, then dry off",desc:"Stay until near close, then back to the resort to shower and change for a fun themed dinner.",pin:HOME},
+    {t:"6:00 PM",cls:"coral",title:"Dinner & show — Medieval Times",desc:"From your wishlist — jousting knights, horses, a four-course feast eaten with your hands. Great evening out on US-192, close to the resort. Book a time slot ahead.",pin:"Medieval Times, US-192 Kissimmee"}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🍳",name:"At the apartment",type:"sug",d:"Self-catered before the water park."},
+    {label:"Lunch",ic:"🍔",name:"Lottawatta Lodge (in park)",type:"sug",d:"Quick service inside Blizzard Beach — stay in for the full day."},
+    {label:"Dinner",ic:"⚔️",name:"Medieval Times",type:"res",d:"Your wishlist dinner-show — book a seating time. Close to the resort on US-192."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 20–25 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"Disney's Blizzard Beach",addr:"1534 Blizzard Beach Dr, Lake Buena Vista"},
+      {name:"Medieval Times",addr:"4510 W Vine St (US-192), Kissimmee"}
+    ],
+    legs:[
+      {road:"🚗 US-192 E → W Buena Vista Dr → Blizzard Beach",time:"~20 min",toll:"free",tollv:"No toll",note:"Disney roads — free"},
+      {road:"🚗 Resort → Medieval Times (US-192)",time:"~10 min",toll:"free",tollv:"No toll",note:"After drying off; Medieval Times is minutes from the resort"}
+    ],
+    tollnote:"All toll-free. Blizzard Beach parking is free (Disney water park). Medieval Times is back toward the resort on US-192 — handy after drying off.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/Disney's+Blizzard+Beach"
+  },
+  budget:{total:"$120",cur:"$",sub:"Show dinner is the big spend",items:[
+    {ic:"🅿️",n:"Parking",d:"Free at Blizzard Beach",v:"$0"},
+    {ic:"🔒",n:"Locker hire",d:"Optional, handy for a full day",v:"$15"},
+    {ic:"🍔",n:"Lunch in park",d:"2 quick-service + drinks",v:"$40"},
+    {ic:"⚔️",n:"Medieval Times",d:"2 adult show + feast (often pre-paid)",v:"$50"},
+    {ic:"💵",n:"Tips",d:"Your 'serving wench/knight'",v:"$15"}
+  ],tip:"Book Medieval Times online in advance for the best price and your preferred seating time — walk-up costs more. Arrive ~45 min early for the pre-show & coronation."},
+  info:[
+    {l:"Water park",v:"Blizzard Beach",x:"Summit Plummet, Teamboat Springs"},
+    {l:"Parking",v:"Free",x:"Disney water park"},
+    {l:"Evening",v:"Medieval Times",x:"Dinner + jousting show"},
+    {l:"Booking",v:"Reserve ahead",x:"Pick a seating time"}
+  ]
+ },
+
+ /* ---------- TUE 15 ---------- */
+ {
+  date:"Tue 15 Sep", dow:"Tue", num:"15", emoji:"🦁",
+  actId:"busch", editable:true, intensity:5, kind:"daytrip",
+  title:"Busch Gardens Tampa",
+  kicker:"Day 12 · Day trip to Tampa",
+  theme:"linear-gradient(150deg,#b5651d,#7a3e0f)",
+  glow:"🦓", hours:"Open ~10:00 AM – 6:00 PM",
+  tags:["Bus from SeaWorld","World-class coasters","Safari & animals"],
+  timeline:[
+    {t:"7:45 AM",cls:"",title:"Drive to the SeaWorld shuttle stop",desc:"Short drive to SeaWorld to catch the free Busch Gardens Shuttle Express (the Mears coach). Park at SeaWorld and find the shuttle pickup near the entrance. No long Tampa drive for you today!",pin:"SeaWorld Orlando — shuttle pickup"},
+    {t:"~8:45 AM",cls:"gold",title:"Board the Shuttle Express",desc:"Free round-trip coach with any Busch Gardens ticket. SeaWorld pickup is around 8:30–9:00 AM; the ride is roughly 75–90 min, arriving Busch Gardens ~10:30 AM. Sit back and relax — someone else drives.",pin:"Busch Gardens Shuttle Express"},
+    {t:"~10:45 AM",cls:"gold",title:"Busch Gardens — coasters first",desc:"SheiKra, Iron Gwazi (a world-beater), Cheetah Hunt, Montu, Kumba & Phoenix Rising. Knock out the thrill rides before the heat & lines.",pin:"Busch Gardens Tampa Bay"},
+    {t:"1:00 PM",cls:"",title:"Lunch + Serengeti animals",desc:"Refuel, then the Serengeti Plain — giraffes, zebras, rhinos. It's a proper zoo/coaster hybrid. Consider the train or safari upgrade.",pin:"Busch Gardens"},
+    {t:"Afternoon",cls:"",title:"Re-rides + shows + cool off",desc:"Hit favourites again as crowds thin; shade and indoor exhibits during any storm. Keep an eye on your return shuttle time.",pin:""},
+    {t:"~6:15 PM",cls:"coral",title:"Return shuttle — be early!",desc:"The return coach leaves around park close (timed to closing). Be at the pickup point 20 min early — the driver will NOT wait. Back at SeaWorld ~8 PM, then a short drive home.",pin:"Busch Gardens → SeaWorld"},
+    {t:"~8:30 PM",cls:"",title:"Drive home + easy dinner",desc:"Quick drive from SeaWorld to the resort. Grab something easy near the resort or cook in — you'll be tired after a big day.",pin:HOME}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🥣",name:"At the apartment + snacks",type:"sug",d:"Eat before the shuttle; bring water & snacks for the coach ride."},
+    {label:"Lunch",ic:"🍗",name:"In-park dining (All-Day option)",type:"sug",d:"Busch Gardens has good quick service; All-Day Dining is decent value on a full day."},
+    {label:"Dinner",ic:"🍕",name:"Easy near the resort or cook in",type:"sug",d:"You'll be back late — keep it simple. CiCi's on US-192 or a self-catered dinner at the apartment."}
+  ],
+  route:{
+    mode:"transit",total:"Drive to SeaWorld, then free coach to Tampa",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"SeaWorld Orlando (shuttle pickup)",addr:"7007 SeaWorld Dr, Orlando"},
+      {name:"Busch Gardens Tampa Bay",addr:"10165 N McKinley Dr, Tampa — via free shuttle"}
+    ],
+    legs:[
+      {road:"🚗 US-192 E → I-4 E → SeaWorld Dr",time:"~25 min drive",toll:"free",tollv:"No toll",note:"Drive to SeaWorld and park — leave the long haul to the coach"},
+      {road:"🚌 Busch Gardens Shuttle Express (Mears coach)",time:"~75–90 min each way",toll:"free",tollv:"Free with ticket",note:"Free round-trip with any Busch Gardens ticket. Reserve a seat in advance via Mears"}
+    ],
+    tollnote:"Big advantage of the bus: no Tampa driving, no fuel, no parking fee — and you can doze on the way. Reserve your shuttle seat ahead (Mears, buschgardens.mears.com). IMPORTANT: confirm the shuttle is still running in September 2026 — at the time of building this, the service was only officially confirmed through mid-2026. If it's not running, you'd drive (~75–90 min each way, toll-free on I-4/I-75).",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/SeaWorld+Orlando"
+  },
+  budget:{total:"$105",cur:"$",sub:"No fuel or parking — the bus is free",items:[
+    {ic:"🚌",n:"Busch Gardens shuttle",d:"Free with your Busch Gardens ticket",v:"$0"},
+    {ic:"🅿️",n:"SeaWorld parking (for shuttle)",d:"To leave the car while you're in Tampa",v:"$0–30"},
+    {ic:"🍗",n:"Lunch in park",d:"2 meals (or All-Day Dining)",v:"$50"},
+    {ic:"🍕",n:"Dinner near resort",d:"Easy / cook-in",v:"$25"},
+    {ic:"💵",n:"Tips",d:"Shuttle driver + dinner",v:"$15"}
+  ],tip:"Taking the free shuttle from SeaWorld saves the fuel, the Busch parking fee and the tiring drive. Two things matter: (1) reserve your seat in advance, and (2) be at the return pickup 20 minutes early — drivers don't wait. Iron Gwazi and SheiKra are bucket-list coasters; ride them first."},
+  info:[
+    {l:"Getting there",v:"Free shuttle",x:"Coach from SeaWorld — no driving to Tampa"},
+    {l:"Coasters",v:"Iron Gwazi · SheiKra",x:"Plus Montu, Cheetah Hunt"},
+    {l:"Animals",v:"Serengeti Plain",x:"Giraffes, rhinos, big cats"},
+    {l:"Key tip",v:"Be early for return",x:"Driver won't wait"}
+  ]
+ },
+
+ /* ---------- WED 16 ---------- */
+ {
+  date:"Wed 16 Sep", dow:"Wed", num:"16", emoji:"🛍️",
+  actId:"rest-springs", editable:true, intensity:1, kind:"rest",
+  title:"Rest Morning + Disney Springs",
+  kicker:"Day 13 · Recover, then a wander",
+  theme:"linear-gradient(150deg,#5a8f7b,#2f8f6b)",
+  glow:"🌿", hours:"Disney Springs ~10:00 AM – 11:00 PM",
+  tags:["Rest morning","Shopping & strolling","Low-key"],
+  timeline:[
+    {t:"Morning",cls:"",title:"Full rest morning",desc:"After the Tampa marathon, take it slow. Lie-in, big breakfast, resort pool & lazy river. A proper breather.",pin:HOME},
+    {t:"Midday",cls:"",title:"Resort amenities",desc:"Orange Lake has pools, golf and water sports — make the most of the resort you've barely seen in daylight. Maybe a quick grocery top-up.",pin:HOME},
+    {t:"2:00 PM",cls:"",title:"Head to Disney Springs",desc:"Free parking in the garages. Open-air shopping, dining & entertainment — no park ticket needed. A relaxed afternoon on your feet, no queues.",pin:"Disney Springs, Lake Buena Vista"},
+    {t:"2:30–6:00 PM",cls:"gold",title:"Wander Disney Springs",desc:"World of Disney store, The Landing, the Marketplace and waterfront. Browse, grab a coffee, watch the boats — a lovely low-energy way to spend the afternoon.",pin:"Disney Springs"},
+    {t:"6:30 PM",cls:"coral",title:"Dinner — Rainforest Cafe",desc:"From your wishlist — the themed jungle restaurant right here at Disney Springs Marketplace. Animatronic animals, indoor thunderstorms, big fun atmosphere. Perfect fit since you're already wandering Disney Springs.",pin:"Rainforest Cafe, Disney Springs"}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🥞",name:"Leisurely at the apartment",type:"sug",d:"No alarms today."},
+    {label:"Or out",ic:"🧇",name:"First Watch or Another Broken Egg",type:"sug",d:"Both are great US brunch chains near Lake Buena Vista — perfect for a relaxed morning before Disney Springs."},
+    {label:"Lunch",ic:"🥗",name:"Poolside / self-catered",type:"sug",d:"Light and easy by the pool before heading out."},
+    {label:"Dinner",ic:"🌴",name:"Rainforest Cafe",type:"sug",d:"On your wishlist & located right at Disney Springs — ideal tonight. Cheaper alt: D-Luxe Burger or Chicken Guy! at the Springs, or a CiCi's buffet near the resort."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 20–25 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"Disney Springs",addr:"1486 Buena Vista Dr, Lake Buena Vista"}
+    ],
+    legs:[
+      {road:"US-192 E → I-4 E → SR-535 / Buena Vista Dr",time:"~22 min",toll:"free",tollv:"No toll",note:"Toll-free the whole way"}
+    ],
+    tollnote:"Disney Springs has multiple free parking garages (Orange, Lime, Grapefruit) — huge and rarely full. No tolls today, and a deliberately low-energy afternoon to recover from Tampa.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/Disney+Springs"
+  },
+  budget:{total:"$110",cur:"$",sub:"Shopping is the variable",items:[
+    {ic:"🅿️",n:"Parking",d:"Free at Disney Springs",v:"$0"},
+    {ic:"🛒",n:"Grocery top-up",d:"Restock fridge / water",v:"$15–30"},
+    {ic:"🛍️",n:"Shopping / merch",d:"World of Disney etc. — your call",v:"$20–80"},
+    {ic:"🍕",n:"Dinner",d:"Disney Springs or CiCi's",v:"$20–45"},
+    {ic:"💵",n:"Tips",d:"If table service",v:"$0–12"}
+  ],tip:"A gentle recovery day after the Tampa drive — rest in the morning, then an easy stroll round Disney Springs (free to enter, no rides, no rush). Set a soft merch budget; World of Disney is very tempting!"},
+  info:[
+    {l:"Type",v:"Rest + Disney Springs",x:"Recover from Tampa"},
+    {l:"Parking",v:"Free garages",x:"Orange / Lime / Grapefruit"},
+    {l:"Vibe",v:"Low-energy",x:"No tickets, no queues"},
+    {l:"Next up",v:"Studios & AK",x:"Bank your energy"}
+  ]
+ },
+
+ /* ---------- THU 17 ---------- */
+ {
+  date:"Thu 17 Sep", dow:"Thu", num:"17", emoji:"🎬",
+  actId:"hollywood", editable:true, intensity:4, kind:"bigpark",
+  title:"Disney's Hollywood Studios",
+  kicker:"Day 14 · Tower of Terror & big rides",
+  theme:"linear-gradient(150deg,#c0392b,#7a1f15)",
+  glow:"🏚️", hours:"Open ~9:00 AM – 9:00 PM",
+  tags:["Tower of Terror","Sci-Fi Dine-In dinner","Big ride day"],
+  timeline:[
+    {t:"8:00 AM",cls:"",title:"Leave for Hollywood Studios",desc:"One of Disney's busiest parks — rope drop matters. With Tower of Terror as your priority, head straight to Sunset Boulevard at opening before the queue builds.",pin:HOME},
+    {t:"9:00 AM",cls:"gold",title:"Tower of Terror first — then the thrills",desc:"Make a beeline for The Twilight Zone Tower of Terror (your favourite!), then Rock 'n' Roller Coaster right next door, Slinky Dog Dash, and Mickey & Minnie's Runaway Railway.",pin:"Sunset Boulevard"},
+    {t:"Late morning",cls:"",title:"Toy Story Land + a bit of Star Wars",desc:"Toy Story Mania & Alien Swirling Saucers. You're not big Star Wars fans, so just dip into Galaxy's Edge for the incredible theming and maybe Smugglers Run — skip the long Rise of the Resistance queue unless it's walk-on.",pin:"Toy Story Land"},
+    {t:"Afternoon",cls:"",title:"Shows + storm break",desc:"The big-budget shows here are excellent: Indiana Jones Epic Stunt Spectacular, Beauty and the Beast Live, and Fantasmic! after dark. Good indoor options during any downpour.",pin:""},
+    {t:"6:30 PM",cls:"coral",title:"Dinner — Sci-Fi Dine-In Theater",desc:"Your requested dinner — eat in a 'car' at a 1950s drive-in cinema showing sci-fi clips. À la carte (burgers, ribs, shakes); around $70 per person with a starter, main, milkshake & tip. A brilliant, atmospheric end to the day. Reserve in My Disney Experience.",pin:"Sci-Fi Dine-In, Hollywood Studios"},
+    {t:"~8:30 PM",cls:"",title:"Head home",desc:"Last big Disney day tomorrow.",pin:HOME}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🍞",name:"At the apartment",type:"sug",d:"Eat before you go — rope drop is key here for Tower of Terror."},
+    {label:"Lunch",ic:"🍔",name:"Backlot Express or Woody's Lunch Box",type:"sug",d:"In-park quick service to keep you going until the big Sci-Fi dinner. Woody's tater tots are a hit."},
+    {label:"Dinner",ic:"🚗",name:"Sci-Fi Dine-In Theater",type:"res",d:"Your chosen dinner — drive-in themed, à la carte (~$70pp with shakes & tip). Reserve in My Disney Experience ahead of time."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 20–25 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"Disney's Hollywood Studios",addr:"351 S Studio Dr, Lake Buena Vista"}
+    ],
+    legs:[
+      {road:"US-192 E → World Dr → Buena Vista Dr",time:"~22 min",toll:"free",tollv:"No toll",note:"Disney roads — free"}
+    ],
+    tollnote:"Toll-free on Disney property. Paid theme-park parking ($30). Studios is compact but intense — your evening Sci-Fi reservation gives a lovely cool-down to end the day.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/Disney's+Hollywood+Studios"
+  },
+  budget:{total:"$250",cur:"$",sub:"Themed dinner + possible LL",items:[
+    {ic:"🅿️",n:"Parking",d:"Disney theme-park parking",v:"$30"},
+    {ic:"🍔",n:"Lunch in park",d:"2 quick-service + drinks",v:"$35"},
+    {ic:"🚗",n:"Dinner — Sci-Fi Dine-In",d:"À la carte, ~$70pp for two",v:"$140"},
+    {ic:"⚡",n:"Lightning Lane (optional)",d:"Skip the line on key rides",v:"$0–40"},
+    {ic:"💵",n:"Tips",d:"~18–20% at Sci-Fi",v:"$26"}
+  ],tip:"Sci-Fi Dine-In books up fast — reserve as early as Disney allows. Tower of Terror is your headliner, so rope-drop it first thing. Since you're not big Star Wars fans, don't burn time queuing for Rise of the Resistance — enjoy Galaxy's Edge's theming and move on."},
+  info:[
+    {l:"Must-do",v:"Tower of Terror",x:"Rope-drop it first"},
+    {l:"Dinner",v:"Sci-Fi Dine-In",x:"Your booked dinner reservation"},
+    {l:"Thrills",v:"Rock 'n' Roller Coaster",x:"Right by Tower of Terror"},
+    {l:"Parking",v:"Paid ($30)",x:""}
+  ]
+ },
+
+ /* ---------- FRI 18 ---------- */
+ {
+  date:"Fri 18 Sep", dow:"Fri", num:"18", emoji:"🐘",
+  actId:"animal", editable:true, intensity:4, kind:"bigpark",
+  title:"Disney's Animal Kingdom",
+  kicker:"Day 15 · Last full park day",
+  theme:"linear-gradient(150deg,#4f7d2e,#2c4a18)",
+  glow:"🦒", hours:"Open ~8:00 AM – 6:00 PM (earliest opener)",
+  tags:["Pandora & safari","Earliest start","Last big day"],
+  timeline:[
+    {t:"7:15 AM",cls:"",title:"Early start — Animal Kingdom opens first",desc:"It's the earliest-opening Disney park. Rope drop Flight of Passage (Pandora) — its queue balloons fast — then Na'vi River Journey.",pin:HOME},
+    {t:"8:00 AM",cls:"gold",title:"Pandora first, then the safari",desc:"Avatar Flight of Passage, then Kilimanjaro Safaris early while the animals are most active and it's cooler.",pin:"Disney's Animal Kingdom"},
+    {t:"12:30 PM",cls:"",title:"Lunch — Satu'li Canteen",desc:"Pandora's excellent quick service (bowls). Or Flame Tree Barbecue with waterfront seating.",pin:"Animal Kingdom"},
+    {t:"Afternoon",cls:"",title:"Expedition Everest, trails & shows",desc:"Everest coaster, the Maharajah Jungle Trek, Gorilla Falls, Festival of the Lion King show. AK tends to wind down by late afternoon.",pin:""},
+    {t:"~5:00 PM",cls:"",title:"Leave for dinner",desc:"Earlier finish than the other parks — perfect for a relaxed final dinner out.",pin:""},
+    {t:"6:30 PM",cls:"coral",title:"Dinner — celebratory last night out",desc:"Your whole wishlist is covered by now, so make the final night a treat: Cheddar's Scratch Kitchen (great value comfort food) or, for something special, Texas de Brazil churrascaria on I-Drive. Or revisit whichever earlier dinner you loved most.",pin:"I-Drive, Orlando"}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🥣",name:"Quick bite before leaving",type:"sug",d:"Early rope-drop day — eat at the apartment."},
+    {label:"Lunch",ic:"🥘",name:"Satu'li Canteen (Pandora)",type:"sug",d:"One of Disney's best quick-service spots — build-your-own bowls."},
+    {label:"Dinner",ic:"🥩",name:"Cheddar's or Texas de Brazil",type:"sug",d:"A celebratory final dinner — Cheddar's for relaxed value, or Texas de Brazil churrascaria for a blow-out last night. Both on/near I-Drive."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 20–25 min each way",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"Disney's Animal Kingdom",addr:"2901 Osceola Pkwy, Bay Lake"},
+      {name:"Dinner — US-192 / I-Drive",addr:"your pick"}
+    ],
+    legs:[
+      {road:"US-192 E → World Dr → Osceola Pkwy (Disney side, free)",time:"~22 min",toll:"free",tollv:"No toll",note:"Stay on the Disney-internal stretch — free"},
+      {road:"Back to dinner via US-192",time:"~15 min",toll:"free",tollv:"No toll",note:"Surface roads"}
+    ],
+    tollnote:"Heads-up: Osceola Parkway becomes a toll road EAST of Disney — but you reach Animal Kingdom on the free western (Disney) section, so no toll if you come via World Drive. Parking is paid at the gate.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/Disney's+Animal+Kingdom"
+  },
+  budget:{total:"$145",cur:"$",sub:"Last park-day spend",items:[
+    {ic:"🅿️",n:"Parking",d:"Disney theme-park parking",v:"$30"},
+    {ic:"🥘",n:"Lunch in park",d:"2 quick-service + drinks",v:"$35–45"},
+    {ic:"🛍️",n:"Last-day merch",d:"Final souvenirs",v:"$0–40"},
+    {ic:"🍽️",n:"Farewell dinner",d:"2 mains + drinks",v:"$40–55"},
+    {ic:"💵",n:"Tips",d:"~18–20% dinner",v:"$8–11"}
+  ],tip:"Flight of Passage is the single most queue-prone ride at Disney World — be at the gate for opening and go straight there. Animal Kingdom closes earliest, leaving a relaxed final evening for your last dinner out."},
+  info:[
+    {l:"Must-do",v:"Flight of Passage",x:"Pandora — go at rope drop"},
+    {l:"Safari",v:"Kilimanjaro Safaris",x:"Best early when cooler"},
+    {l:"Opening",v:"~8:00 AM",x:"Earliest Disney park"},
+    {l:"Toll tip",v:"Use World Dr",x:"Avoids Osceola Pkwy toll"}
+  ]
+ },
+
+ /* ---------- SAT 19 ---------- */
+ {
+  date:"Sat 19 Sep", dow:"Sat", num:"19", emoji:"👋",
+  actId:"travel-home", editable:false, intensity:2, kind:"travel",
+  title:"Last Morning & Fly Home",
+  kicker:"Day 16 · Pack, return car, VS74",
+  theme:"linear-gradient(150deg,#34607e,#16303f)",
+  glow:"🛫", hours:"Car back 6:20 PM · VS74 dep 8:30 PM",
+  tags:["Check-out","Hertz drop 6:20 PM","VS74 home"],
+  timeline:[
+    {t:"Morning",cls:"",title:"Last pool morning & pack",desc:"Enjoy a final relaxed morning at the resort. Pack, use up fridge food, do a final sweep of the apartment.",pin:HOME},
+    {t:"~11:00 AM",cls:"",title:"Check out of Orange Lake",desc:"Settle any incidentals. Load the car. You have the day free before the evening flight.",pin:HOME},
+    {t:"Midday",cls:"",title:"Final lunch & last bits",desc:"Grab a last American lunch, any last-minute shopping (outlet malls on I-Drive if you want), or a final wander.",pin:"I-Drive / Vineland outlets (optional)"},
+    {t:"~4:30 PM",cls:"",title:"Head to the airport",desc:"Allow time to refuel the hire car (Hertz may require full tank), then drop it off.",pin:"Orlando International Airport"},
+    {t:"6:20 PM",cls:"coral",title:"Hertz car drop-off — A Side",desc:"Return the car to Hertz at the A-Side terminal. Then check in for the overnight flight home.",pin:"MCO Terminal A, Hertz"},
+    {t:"8:30 PM",cls:"gold",title:"VS74 departs Orlando",desc:"Overnight flight to Manchester. Clocks go forward 5 hrs. Try to sleep!",pin:"MCO → MAN"}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🍳",name:"Use up the apartment food",type:"sug",d:"Finish off what's in the fridge before check-out."},
+    {label:"Lunch",ic:"🍔",name:"Final US lunch out",type:"sug",d:"One last American classic — a diner or a Cheddar's/Olive Garden you've enjoyed."},
+    {label:"Dinner",ic:"🛩️",name:"In-flight on VS74",type:"sug",d:"Evening meal served on the overnight flight home."}
+  ],
+  route:{
+    mode:"driving",total:"≈ 35–45 min to MCO",
+    stops:[
+      {name:"Orange Lake Resort",addr:HOME},
+      {name:"Orlando Int'l Airport (Hertz A-Side)",addr:"1 Jeff Fuqua Blvd, Orlando"}
+    ],
+    legs:[
+      {road:"US-192 → I-4 E → SR-417 Greeneway → MCO",time:"~35 min",toll:"has",tollv:"≈ $3.50–5.00",note:"Toll road — quickest to the airport"}
+    ],
+    tollnote:"Use SR-417 for the quickest airport run (small toll, billed via Hertz PlatePass). Top up fuel near the airport first — Hertz typically wants the tank full to avoid hefty refuel charges. Build in buffer time for the evening flight.",
+    maps:"https://www.google.com/maps/dir/Holiday+Inn+Club+Vacations+Orange+Lake+Resort/Orlando+International+Airport"
+  },
+  budget:{total:"$105",cur:"$",sub:"Final-day costs",items:[
+    {ic:"⛽",n:"Refuel hire car",d:"Fill the Buick Encore (~14 gal tank, ~$3/gal)",v:"$40"},
+    {ic:"🛣️",n:"Tolls to MCO",d:"SR-417",v:"$4–6"},
+    {ic:"🍔",n:"Final lunch",d:"2 mains + drinks",v:"$25–40"},
+    {ic:"🛍️",n:"Last souvenirs (optional)",d:"Outlet malls if time",v:"$0–40"},
+    {ic:"💵",n:"Tips",d:"Lunch gratuity",v:"$5–8"}
+  ],tip:"Refuel the car at a station near MCO (not at the airport — it's dearer) to avoid Hertz's premium refuel fee. Leave plenty of buffer for the car drop, terminal shuttle and security before VS74."},
+  info:[
+    {l:"Check-out",v:"~11:00 AM",x:"Orange Lake Resort"},
+    {l:"Car drop",v:"Hertz A-Side 6:20 PM",x:"Refuel first"},
+    {l:"Flight home",v:"VS74",x:"MCO 8:30 PM → MAN 9:40 AM (+1)"},
+    {l:"Tip",v:"Buffer time",x:"Allow 2.5–3 hrs at MCO"}
+  ]
+ },
+
+ /* ---------- SUN 20 ---------- */
+ {
+  date:"Sun 20 Sep", dow:"Sun", num:"20", emoji:"🏡",
+  actId:"arrive-home", editable:false, intensity:0, kind:"travel",
+  title:"Arrive Home & Collect Car",
+  kicker:"Day 17 · Back to Manchester",
+  theme:"linear-gradient(150deg,#566b7a,#2c3a45)",
+  glow:"🌧️", hours:"VS74 lands 9:40 AM",
+  tags:["Land 9:40 AM","Parking ends 11 AM","Home"],
+  timeline:[
+    {t:"9:40 AM",cls:"gold",title:"VS74 lands at Manchester",desc:"Welcome home! Through immigration & baggage reclaim.",pin:"Manchester Airport"},
+    {t:"~10:30 AM",cls:"",title:"Collect car from airport parking",desc:"Head to the parking provider (use your saved reference). Your parking window ends at 11:00 AM — aim to collect before then.",pin:"Manchester Airport parking"},
+    {t:"11:00 AM",cls:"coral",title:"Parking window ends",desc:"Be away by 11:00 AM to avoid any extra charges on the airport parking booking.",pin:""},
+    {t:"Midday",cls:"",title:"Drive home — trip complete! 🎉",desc:"An incredible 15-night Florida adventure done. Time for a proper cup of tea.",pin:"Home"}
+  ],
+  meals:[
+    {label:"Breakfast",ic:"🛩️",name:"In-flight before landing",type:"sug",d:"Light breakfast service on VS74 before arrival."},
+    {label:"Back home",ic:"🫖",name:"Tea & toast at home",type:"sug",d:"Nothing beats it after a long-haul flight!"}
+  ],
+  route:{
+    mode:"driving",total:"Home from MAN",
+    stops:[
+      {name:"Manchester Airport",addr:"Manchester, UK"},
+      {name:"Airport parking (collect car)",addr:"by 11:00 AM"},
+      {name:"Home",addr:"Pontefract, West Yorkshire"}
+    ],
+    legs:[
+      {road:"Parking shuttle → M56 → M62 home",time:"varies",toll:"free",tollv:"No toll",note:"Standard motorway drive home"}
+    ],
+    tollnote:"Collect your car before the 11:00 AM parking deadline. No tolls on the usual M56/M62 route home to West Yorkshire.",
+    maps:"https://www.google.com/maps/dir/Manchester+Airport/Pontefract"
+  },
+  budget:{total:"£10",cur:"£",sub:"Just the drive home",items:[
+    {ic:"⛽",n:"Fuel home",d:"MAN → Pontefract (~65 mi)",v:"£12"},
+    {ic:"🅿️",n:"Airport parking",d:"Pre-paid",v:"Paid"}
+  ],tip:"Collect the car by <b>11:00 AM</b> to stay within your booked parking window. Then home, unpack, and start planning the next one!"},
+  info:[
+    {l:"Arrival",v:"VS74 — 9:40 AM",x:"Manchester Airport"},
+    {l:"Parking ends",v:"11:00 AM",x:"Collect car before this"},
+    {l:"Home",v:"Pontefract",x:"~1 hr drive"},
+    {l:"Status",v:"Trip complete 🎉",x:"Hope it was magical!"}
+  ]
+ }
+];
+
+/* =================== STATE =================== */
+let activeSeg = "overview";   // overview | itinerary | rides | packing
+let activeDay = 2;            // default to first arrival/active content (index)
+let activeTab = "plan";       // plan | route | budget | info
+let checkState = {};          // ticked checkboxes (rides, packing, springs, day-bags)
+let spend = {};               // actual spend logged per slot index
+
+/* ---- persistence (works when hosted / saved to home screen) ----
+   Wrapped so it degrades to session-only if storage is unavailable. */
+const STORE_KEY = "orlando2026_pub_v1";
+let _storeOK = true;
+let _savedAssignment=null, _savedSoft=null;
+function loadStore(){
+  try{
+    const raw=localStorage.getItem(STORE_KEY);
+    if(!raw) return;
+    const s=JSON.parse(raw);
+    if(s.checkState) checkState=s.checkState;
+    if(s.spend) spend=s.spend;
+    if(Array.isArray(s.assignment) && s.assignment.length===DAYS.length) _savedAssignment=s.assignment;
+    if(Array.isArray(s.softFixed)) _savedSoft=s.softFixed;
+  }catch(e){ _storeOK=false; }
+}
+function saveStore(){
+  if(!_storeOK) return;
+  try{
+    localStorage.setItem(STORE_KEY, JSON.stringify({
+      checkState, spend, assignment, softFixed:[...softFixed]
+    }));
+  }catch(e){ _storeOK=false; }
+}
+
+/* =================== SLOT / ACTIVITY MODEL =================== */
+/* SLOTS = fixed calendar positions (date never moves).
+   ACT   = activity content keyed by actId (the swappable modules).
+   assignment[i] = which actId currently sits in slot i. */
+const SLOTS = DAYS.map((d,i)=>({
+  idx:i, date:d.date, dow:d.dow, num:d.num,
+  dayLabel:"Day "+(i+1),
+  fixed:!d.editable,
+  origActId:d.actId
+}));
+const ACT = {};
+DAYS.forEach(d=>{ ACT[d.actId]=d; });
+let assignment = DAYS.map(d=>d.actId);   // default: original order
+const softFixed = new Set();             // slots the user has saved/locked in
+let pendingSlot = null;                  // a staged-but-unsaved change
+let pendingAct  = null;
+
+/* friendly names + emoji for the dropdowns */
+const ACT_NAME = {
+  "travel-out":"✈️ Travel to Manchester",
+  "arrive":"🛬 Fly out & arrive",
+  "typhoon":"🌊 Typhoon Lagoon",
+  "discovery":"🐬 Discovery Cove",
+  "mnsshp":"🎃 Halloween Party",
+  "magic":"🏰 Magic Kingdom",
+  "epic":"🌌 Epic Universe",
+  "rest-db":"🎯 Rest + Dave & Buster's",
+  "seaworld":"🐋 SeaWorld",
+  "epcot":"🌍 EPCOT",
+  "blizzard":"❄️ Blizzard Beach",
+  "busch":"🦁 Busch Gardens (Tampa)",
+  "rest-springs":"🛍️ Rest + Disney Springs",
+  "hollywood":"🎬 Hollywood Studios",
+  "animal":"🐘 Animal Kingdom",
+  "travel-home":"👋 Fly home",
+  "arrive-home":"🏡 Arrive home"
+};
+
+/* which slots are editable, and the pool of activities that can occupy them */
+const EDITABLE_SLOTS = SLOTS.filter(s=>!s.fixed).map(s=>s.idx);
+const POOL_ACTS = EDITABLE_SLOTS.map(i=>SLOTS[i].origActId); // activities that can be moved around
+
+/* merge a slot's calendar with its assigned activity for rendering */
+function getDay(i){
+  const slot=SLOTS[i];
+  const a=ACT[assignment[i]];
+  // rewrite the "Day N ·" prefix in the kicker to match the slot position
+  let kicker=a.kicker.replace(/^Day\s+\d+/, slot.dayLabel);
+  return Object.assign({}, a, {
+    date:slot.date, dow:slot.dow, num:slot.num,
+    kicker:kicker
+  });
+}
+
+/* ---- BALANCING ENGINE ----
+   After the user pins an activity to an editable slot, re-sequence the OTHER
+   editable activities into the best order, following the agreed rules:
+   - no repeats (each activity used once)
+   - avoid two high-intensity (4-5) days back-to-back
+   - keep rest/water days spread out, not clustered
+   - don't put a megapark (5) immediately after another 4-5 day
+   Considers the locked neighbours too (e.g. Epic Universe on the 10th). */
+function intensityOf(actId){ return ACT[actId].intensity; }
+function kindOf(actId){ return ACT[actId].kind; }
+
+function scoreArrangement(assign){
+  let score=0;
+  for(let i=1;i<assign.length;i++){
+    const a=intensityOf(assign[i-1]), b=intensityOf(assign[i]);
+    // penalise consecutive heavy days
+    if(a>=4 && b>=4) score+=18;
+    if(a===5 && b===5) score+=14;              // two megadays in a row = worst
+    if(a>=4 && b>=4 && a+b>=9) score+=6;
+    // reward a lighter day (rest/water/leisure <=2) following a heavy one
+    if(a>=4 && b<=2) score-=8;
+    if(a<=2 && b>=4) score-=4;
+    // mild penalty for two rest/very-light days adjacent (wastes good days)
+    if(a<=1 && b<=1) score+=5;
+    // gentle nudge: avoid two water days touching
+    if(kindOf(assign[i-1])==="water" && kindOf(assign[i])==="water") score+=6;
+  }
+  // spread: reward rest/light days sitting away from the ends-clusters
+  return score;
+}
+
+/* Reorder only the FREE editable slots (not hard-fixed, not soft-fixed),
+   honouring `pinnedSlot`->`pinnedAct` plus every soft-fixed slot already chosen.
+   The activities that land in the free slots are whatever isn't locked anywhere. */
+function rebalance(pinnedSlot, pinnedAct){
+  // slots that are locked: hard-fixed, soft-fixed, and the just-pinned one
+  const lockedSlots = new Set();
+  SLOTS.forEach(s=>{ if(s.fixed) lockedSlots.add(s.idx); });
+  softFixed.forEach(i=>lockedSlots.add(i));
+  if(pinnedSlot!=null) lockedSlots.add(pinnedSlot);
+
+  // what activity sits in each locked slot
+  const lockedActOf={};
+  SLOTS.forEach(s=>{ if(s.fixed) lockedActOf[s.idx]=s.origActId; });
+  softFixed.forEach(i=>{ lockedActOf[i]=assignment[i]; });
+  if(pinnedSlot!=null) lockedActOf[pinnedSlot]=pinnedAct;
+
+  // free slots = editable & not locked
+  const freeSlots = EDITABLE_SLOTS.filter(i=>!lockedSlots.has(i));
+  // activities used up by locks
+  const usedActs = new Set(Object.values(lockedActOf));
+  // free activities = full pool minus used (these fill the free slots)
+  const freeActs = POOL_ACTS.filter(a=>!usedActs.has(a));
+
+  function buildFull(order){
+    const full=new Array(SLOTS.length);
+    SLOTS.forEach(s=>{ full[s.idx]=lockedActOf[s.idx]!==undefined?lockedActOf[s.idx]:assignment[s.idx]; });
+    Object.keys(lockedActOf).forEach(i=>{ full[i]=lockedActOf[i]; });
+    freeSlots.forEach((slotIdx,k)=>{ full[slotIdx]=order[k]; });
+    return full;
+  }
+  function fullScore(full){
+    let sc=0;
+    for(let i=1;i<full.length;i++){
+      const a=intensityOf(full[i-1]), b=intensityOf(full[i]);
+      if(a>=4&&b>=4) sc+=20;
+      if(a===5&&b===5) sc+=22;
+      if(a>=4&&b<=2) sc-=10;
+      if(a<=2&&b>=4) sc-=6;
+      if(a<=1&&b<=1) sc+=6;
+      if(kindOf(full[i-1])==="water"&&kindOf(full[i])==="water") sc+=8;
+      if(kindOf(full[i-1])==="daytrip"&&b>=4) sc+=10;
+      if(a>=4&&kindOf(full[i])==="daytrip") sc+=10;
+      if(kindOf(full[i])==="daytrip"&&(a===5)) sc+=4;
+    }
+    for(let i=2;i<full.length;i++){
+      if(intensityOf(full[i-2])>=4&&intensityOf(full[i-1])>=4&&intensityOf(full[i])>=4) sc+=30;
+    }
+    return sc;
+  }
+
+  let best=null, bestScore=Infinity;
+  const arr=freeActs.slice();
+  const n=arr.length;
+  const used=new Array(n).fill(false);
+  const cur=[];
+  let iters=0, CAP=400000;
+  function perm(){
+    if(iters++>CAP) return;
+    if(cur.length===n){
+      const full=buildFull(cur);
+      const sc=fullScore(full);
+      if(sc<bestScore){ bestScore=sc; best=full.slice(); }
+      return;
+    }
+    for(let i=0;i<n;i++){
+      if(used[i]) continue;
+      used[i]=true; cur.push(arr[i]);
+      perm();
+      cur.pop(); used[i]=false;
+    }
+  }
+  perm();
+  if(best) assignment=best;
+}
+
+/* Stage a change without applying it yet (one day at a time). */
+function stageChange(slotIdx, actId){ pendingSlot=slotIdx; pendingAct=actId; }
+function clearPending(){ pendingSlot=null; pendingAct=null; }
+
+/* Save the staged change: pin it, soft-fix it, rebalance the remaining free days. */
+function savePending(){
+  if(pendingSlot==null) return;
+  const slot=pendingSlot, act=pendingAct;
+  rebalance(slot, act);     // places act at slot + reflows free days around all locks
+  softFixed.add(slot);      // this day is now locked in for future recalcs
+  clearPending();
+}
+
+/* Release a soft-fixed day so it can move again. */
+function unlockSoft(slotIdx){ softFixed.delete(slotIdx); }
+
+/* reset to the original agreed plan */
+function resetPlan(){ assignment=DAYS.map(d=>d.actId); softFixed.clear(); clearPending(); }
+
+/* per-day packing list, tailored by activity type & specific venue */
+function dayPackList(d){
+  const base=["Sun cream (high factor)","Sunglasses & hat","Refillable water bottle","Phone + power bank","Light rain poncho (PM storms)","Some cash for tips"];
+  const k=d.kind, id=d.actId;
+  let extra=[];
+  if(k==="water"){
+    extra=["Swimwear (on under clothes)","Quick-dry towel","Water shoes / flip-flops","Waterproof phone pouch","Goggles","Change of dry clothes","Cash/card for locker hire"];
+    return ["Swimwear ×2","Quick-dry towels","Water shoes","Waterproof phone pouch","Goggles","Change of dry clothes","Sun cream (reapply often)","Sunglasses & hat","Refillable water bottle","Cash for locker hire & tips"];
+  }
+  if(id==="discovery"){
+    return ["Photo ID (for your reservation)","Swimwear (on under clothes)","Towel (or use their free ones)","Underwater camera/GoPro (optional)","Sunglasses & hat","Cash for the optional photo package","(Reef-safe sun cream is provided free — regular cream not allowed)"];
+  }
+  if(id==="mnsshp"){
+    return ["Party tickets (in app/wallet)","Light Halloween costume bits (optional)","Small bag for trick-or-treat candy","Phone + power bank (long night)","Light layer for late evening","Comfortable shoes","Sun cream & hat for the afternoon","Some cash for treats & tips"];
+  }
+  if(id==="epic"||id==="busch"||id==="seaworld"){
+    return base.concat(["Comfortable trainers","Park tickets (in app/wallet)",id==="busch"?"Shuttle reservation confirmation":"Lightning Lane/Express plan in app","Light layer for indoor AC","Hand sanitiser"]);
+  }
+  if(k==="bigpark"){ // Disney parks
+    return base.concat(["Comfortable trainers (lots of walking)","Park tickets in My Disney Experience","Join virtual queues at 7 AM in the app","Light layer for indoor AC","Portable fan (optional, it's hot)"]);
+  }
+  if(id==="rest-springs"){
+    return ["Comfortable shoes for strolling","Sunglasses & hat","Reusable shopping bag","Card for shopping & dinner","Light layer for indoor AC","Refillable water bottle"];
+  }
+  if(id==="rest-db"){
+    return ["Card for game credits & dinner","Comfortable clothes","Light layer (Dave & Buster's is cold inside)","Sunglasses for the drive"];
+  }
+  if(id==="arrive"){
+    return ["Passports & travel docs","Hertz voucher + UK driving licence","Reusable bags for the big shop","Card + some US dollars","Phone with maps offline","Sun cream to start the trip"];
+  }
+  if(id==="travel-out"){
+    return ["Passports & ESTA","Flight & hotel confirmations","Airport parking reference","Overnight bag essentials","Phone chargers","Comfy clothes for travel"];
+  }
+  if(id==="travel-home"){
+    return ["Passports & boarding passes","Refuel receipt (near MCO)","Hertz drop-off paperwork","Reusable water bottle (empty for security)","Snacks for the overnight flight","Neck pillow & eye mask"];
+  }
+  if(id==="arrive-home"){
+    return ["Passports","Airport parking reference to collect car","House keys","Patience for tired legs!"];
+  }
+  return base;
+}
+
+/* a short one-line descriptor for an activity (first tag, cleaned) */
+function shortSub(d){
+  const t=(d.tags&&d.tags[0])?d.tags[0]:"";
+  return t.replace(/—.*/,"").trim()||d.kicker.replace(/^Day\s+\d+\s*·\s*/,"");
+}
+
+/* honest feedback: flag any remaining back-to-back heavy days the algorithm
+   couldn't fully avoid given the fixed anchors */
+function balanceWarnings(){
+  const issues=[];
+  for(let i=1;i<assignment.length;i++){
+    const a=intensityOf(assignment[i-1]), b=intensityOf(assignment[i]);
+    if(a>=4&&b>=4){
+      issues.push(`${ACT[assignment[i-1]].title} (${SLOTS[i-1].dow}) → ${ACT[assignment[i]].title} (${SLOTS[i].dow})`);
+    }
+  }
+  if(!issues.length) return "";
+  return "Two busier days fall together: "+issues.join("; ")+". This is the best balance possible around your fixed dates — consider whether you're happy with it.";
+}
+
+/* =================== HELPERS =================== */
+const $ = (s,el=document)=>el.querySelector(s);
+const ce = (t,c)=>{const e=document.createElement(t);if(c)e.className=c;return e;};
+
+/* countdown */
+(function(){
+  const target = new Date("2026-09-04T08:00:00Z");
+  const now = new Date();
+  const diff = Math.ceil((target-now)/(1000*60*60*24));
+  $("#cd").textContent = diff>0?diff:"🎉";
+})();
+
+/* =================== SEGMENT NAV =================== */
+const SEGS=[
+  {id:"overview",label:"Overview",icon:"✦"},
+  {id:"itinerary",label:"Day by Day",icon:"📅"},
+  {id:"rides",label:"Rides & Shows",icon:"🎢"},
+  {id:"info",label:"Info",icon:"ℹ️"},
+  {id:"packing",label:"Essentials",icon:"🧳"}
+];
+function renderSeg(){
+  const seg=$("#seg"); seg.innerHTML="";
+  SEGS.forEach(s=>{
+    const b=ce("button",activeSeg===s.id?"on":"");
+    b.innerHTML=`<span>${s.icon}</span> ${s.label}`;
+    b.onclick=()=>{activeSeg=s.id;render();window.scrollTo({top:0,behavior:"smooth"});};
+    seg.appendChild(b);
+  });
+}
+
+/* =================== ITINERARY =================== */
+function isToday(slotIdx){
+  const now=new Date();
+  return now.getFullYear()===2026 && now.getMonth()===8 && parseInt(SLOTS[slotIdx].num,10)===now.getDate();
+}
+function dayStrip(){
+  const wrap=ce("div","daystrip");
+  SLOTS.forEach((s,i)=>{
+    const d=getDay(i);
+    const today=isToday(i);
+    const c=ce("div","dchip"+(i===activeDay?" on":"")+(today?" today":""));
+    c.innerHTML=`${today?'<div class="todaytag">TODAY</div>':''}<div class="dow">${d.dow}</div><div class="dnum">${d.num}</div><div class="demo">${d.emoji}</div>`;
+    c.onclick=()=>{activeDay=i;activeTab="plan";render();};
+    wrap.appendChild(c);
+  });
+  return wrap;
+}
+
+function renderTab(d){
+  const body=ce("div","tabbody");
+  if(activeTab==="plan"){
+    if(d.rest){ /* not used */ }
+    const tl=ce("div","tl");
+    d.timeline.forEach(ev=>{
+      const e=ce("div","ev "+(ev.cls||""));
+      e.innerHTML=`<div class="t">${ev.t}</div><div class="title">${ev.title}</div>
+        <div class="desc">${ev.desc}</div>${ev.pin?`<div class="pin">📍 ${ev.pin}</div>`:""}`;
+      tl.appendChild(e);
+    });
+    body.appendChild(tl);
+    // meals
+    const ml=ce("div"); ml.style.marginTop="18px";
+    ml.innerHTML=`<div class="section-label">Dining</div>`;
+    d.meals.forEach(m=>{
+      const x=ce("div","meal");
+      const badge = m.type==="res"?`<span class="res">BOOKED</span>`:`<span class="sug">SUGGESTION</span>`;
+      x.innerHTML=`<div class="ic">${m.ic}</div><div class="mb">
+        <div class="ml">${m.label}</div>
+        <div class="mn">${m.name}${badge}</div>
+        <div class="md">${m.d}</div></div>`;
+      ml.appendChild(x);
+    });
+    body.appendChild(ml);
+
+    // day-specific packing list
+    const items=dayPackList(d);
+    if(items.length){
+      const pk=ce("div"); pk.style.marginTop="18px";
+      pk.innerHTML=`<div class="section-label">Day bag — what to take ${d.glow}</div>`;
+      items.forEach((item,ii)=>{
+        const key=`daypack-${activeDay}-${ii}`;
+        const done=checkState[key];
+        const row=ce("div","check"+(done?" done":""));
+        row.innerHTML=`<div class="box">${done?'✓':''}</div><div class="ct">${item}</div>`;
+        row.onclick=()=>{checkState[key]=!checkState[key];render();};
+        pk.appendChild(row);
+      });
+      body.appendChild(pk);
+    }
+
+    // Disney Springs shop checklist (only on the Disney Springs day)
+    if(d.actId==="rest-springs"){
+      const shops=["World of Disney (the big one)","Disney's Days of Christmas","The LEGO Store","Disney Pin Traders","UNIQLO","Sephora","Pandora Jewelry","Vera Bradley","Sugarboo & Co.","The Ganachery (chocolate)","Goofy's Candy Co.","Disney Style","Marketplace Co-Op","Levi's","Columbia Sportswear","Lilly Pulitzer","Coca-Cola Store (rooftop bar)","M&M's Store","Everglazed Donuts (treat!)","Gideon's Bakehouse (huge cookies — worth the queue)"];
+      const sh=ce("div"); sh.style.marginTop="18px";
+      sh.innerHTML=`<div class="section-label">🛍️ Disney Springs — shops to tick off</div>`;
+      shops.forEach((shop,si)=>{
+        const key=`springs-${si}`;
+        const done=checkState[key];
+        const row=ce("div","check"+(done?" done":""));
+        row.innerHTML=`<div class="box">${done?'✓':''}</div><div class="ct">${shop}</div>`;
+        row.onclick=()=>{checkState[key]=!checkState[key];render();};
+        sh.appendChild(row);
+      });
+      const note=ce("div","tipbox"); note.style.marginTop="10px";
+      note.innerHTML=`💡 Disney Springs is huge — these are the highlights across the Marketplace, The Landing and West Side. <b>Gideon's Bakehouse</b> and <b>Everglazed</b> are cult favourites if you fancy a sweet treat while you wander.`;
+      sh.appendChild(note);
+      body.appendChild(sh);
+    }
+  }
+  else if(activeTab==="route"){
+    if(!d.route){
+      const r=ce("div","rest-banner");
+      r.innerHTML=`<div class="e">🛋️</div><div class="rt">No travel today</div><div class="rd">A stay-put day.</div>`;
+      body.appendChild(r); return body;
+    }
+    const head=ce("div");
+    head.innerHTML=`<div class="section-label">Route · ${d.route.total}</div>`;
+    body.appendChild(head);
+    const r=d.route;
+    r.stops.forEach((s,i)=>{
+      const stop=ce("div","route-stop"+(i===r.stops.length-1?" end":""));
+      const last=i===r.stops.length-1;
+      stop.innerHTML=`<div class="lr"><div class="node"></div>${!last?'<div class="seg-line"></div>':''}</div>
+        <div class="rc"><div class="rname">${s.name}</div><div class="raddr">${s.addr}</div></div>`;
+      body.appendChild(stop);
+      if(r.legs[i]){
+        const lg=r.legs[i];
+        const leg=ce("div","leg");
+        leg.innerHTML=`<div class="lh"><span class="road">🛣️ ${lg.road}</span><span class="time">${lg.time}</span></div>
+          <div class="toll"><span class="badge ${lg.toll}">${lg.toll==="has"?"TOLL":"NO TOLL"}</span><span>${lg.tollv} · ${lg.note}</span></div>`;
+        body.appendChild(leg);
+      }
+    });
+    const tn=ce("div","toll-note"); tn.innerHTML=`💡 ${r.tollnote}`;
+    body.appendChild(tn);
+    const a=ce("a","maplink"); a.href=r.maps; a.target="_blank"; a.rel="noopener";
+    a.innerHTML=`🗺️ Open route in Maps`;
+    body.appendChild(a);
+  }
+  else if(activeTab==="budget"){
+    const b=d.budget;
+    const t=ce("div","bud-total");
+    t.innerHTML=`<div class="bl">Suggested spend today</div>
+      <div class="bn"><span class="cur">${b.cur}</span>${b.total.replace(/[£$]/g,"")}</div>
+      <div class="bsub">${b.sub} · for two people</div>`;
+    body.appendChild(t);
+    b.items.forEach(it=>{
+      const r=ce("div","budrow");
+      r.innerHTML=`<div class="bic">${it.ic}</div>
+        <div class="bt"><div class="bn2">${it.n}</div><div class="bd">${it.d}</div></div>
+        <div class="bv">${it.v}</div>`;
+      body.appendChild(r);
+    });
+    const tip=ce("div","tipbox"); tip.innerHTML=`💡 <b>Tip:</b> ${b.tip}`;
+    body.appendChild(tip);
+
+    // ---- actual spend tracker ----
+    const cur=b.cur;
+    const estNum=parseInt((b.total.match(/\d+/)||[0])[0],10);
+    const logged=(spend[activeDay]!=null)?spend[activeDay]:"";
+    const tr=ce("div","spendtrack");
+    tr.innerHTML=`<div class="section-label" style="margin-top:4px">💷 Track what you actually spent</div>`;
+    const box=ce("div","spendbox");
+    box.innerHTML=`
+      <label class="spendlabel">Today's actual spend (${cur})</label>
+      <div class="spendinput">
+        <span class="spendcur">${cur}</span>
+        <input type="number" inputmode="decimal" min="0" step="1" value="${logged}" placeholder="0" id="spendIn">
+      </div>
+      <div class="spendcompare" id="spendCmp"></div>`;
+    tr.appendChild(box);
+    body.appendChild(tr);
+    // wire up after insert
+    setTimeout(()=>{
+      const inp=document.querySelector("#spendIn");
+      const cmp=document.querySelector("#spendCmp");
+      if(!inp||!cmp) return;
+      const paint=(val)=>{
+        if(val===""||val==null){ cmp.innerHTML=`<span class="cmpneutral">Estimate ${cur}${estNum} · log your spend to compare</span>`; return; }
+        const n=parseFloat(val)||0;
+        const diff=n-estNum;
+        if(diff<=0) cmp.innerHTML=`<span class="cmpunder">✓ ${cur}${Math.abs(diff)} under the ${cur}${estNum} estimate</span>`;
+        else cmp.innerHTML=`<span class="cmpover">▲ ${cur}${diff} over the ${cur}${estNum} estimate</span>`;
+      };
+      paint(logged);
+      inp.oninput=(e)=>{ paint(e.target.value); };
+      inp.onchange=(e)=>{
+        const v=e.target.value;
+        if(v==="") delete spend[activeDay]; else spend[activeDay]=parseFloat(v)||0;
+        saveStore(); render();
+      };
+    },0);
+  }
+  else if(activeTab==="info"){
+    const head=ce("div"); head.innerHTML=`<div class="section-label">Key info & logistics</div>`;
+    body.appendChild(head);
+    const g=ce("div","info-grid");
+    d.info.forEach(it=>{
+      const c=ce("div","info-card");
+      c.innerHTML=`<div class="il">${it.l}</div><div class="iv ${it.mono?'mono':''}">${it.v}</div>${it.x?`<div class="ix">${it.x}</div>`:""}`;
+      g.appendChild(c);
+    });
+    body.appendChild(g);
+  }
+  return body;
+}
+
+function renderItinerary(){
+  const m=$("#main"); 
+  m.appendChild(dayStrip());
+  const d=getDay(activeDay);
+  const slot=SLOTS[activeDay];
+  const card=ce("div","daycard");
+  // head
+  const head=ce("div","dc-head");
+  head.innerHTML=`<div class="bg" style="background:${d.theme}"></div>
+    <div class="glow">${d.glow}</div>
+    <div class="inner">
+      <div class="kicker">${d.kicker}${slot.fixed?' · 🔒 FIXED':' · ✎ editable'}</div>
+      <h2>${d.title}</h2>
+      <div class="hrs">🕑 ${d.hours}</div>
+      <div class="tags">${d.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
+    </div>`;
+  card.appendChild(head);
+
+  // inline swap control on editable days
+  if(!slot.fixed){
+    const sw=ce("div","swapbar");
+    const isPending=(pendingSlot===activeDay);
+    const isSoft=softFixed.has(activeDay);
+    const lab=ce("span","swl"); lab.textContent="Swap this day:";
+    sw.appendChild(lab);
+    const sel=buildDaySelect(activeDay);
+    sw.appendChild(sel);
+    card.appendChild(sw);
+    if(isPending){
+      const act=ce("div","swapactions");
+      const save=ce("button","savebtn"); save.innerHTML="✓ Save & recalculate";
+      save.onclick=()=>{savePending();render();};
+      const cancel=ce("button","cancelbtn"); cancel.innerHTML="Cancel";
+      cancel.onclick=()=>{clearPending();render();};
+      act.appendChild(save); act.appendChild(cancel);
+      card.appendChild(act);
+    } else if(isSoft){
+      const note=ce("div","swapnote");
+      note.innerHTML=`🔗 You've locked this day in. <span class="unlink">Unlock to change again</span>`;
+      note.querySelector(".unlink").onclick=()=>{unlockSoft(activeDay);render();};
+      card.appendChild(note);
+    }
+  }
+
+  // tabs
+  const tabs=ce("div","tabs");
+  const TAB=[["plan","📋 Plan"],["route","🚗 Route"],["budget","💷 Budget"],["info","ℹ️ Info"]];
+  TAB.forEach(([id,label])=>{
+    const b=ce("button",activeTab===id?"on":"");
+    b.innerHTML=label;
+    b.onclick=()=>{activeTab=id;render();};
+    tabs.appendChild(b);
+  });
+  card.appendChild(tabs);
+  card.appendChild(renderTab(d));
+  m.appendChild(card);
+}
+
+/* build a <select> for an editable slot. Changing it STAGES a pending change
+   (shown with a Save button) rather than applying immediately. */
+function buildDaySelect(slotIdx){
+  const sel=ce("select","dayselect");
+  const currentVal = (pendingSlot===slotIdx)?pendingAct:assignment[slotIdx];
+  POOL_ACTS.forEach(actId=>{
+    const o=document.createElement("option");
+    o.value=actId;
+    o.textContent=ACT_NAME[actId]||actId;
+    if(currentVal===actId) o.selected=true;
+    sel.appendChild(o);
+  });
+  // disable while another day has an unsaved change (one at a time)
+  if(pendingSlot!=null && pendingSlot!==slotIdx) sel.disabled=true;
+  // disable soft-fixed days (must unlock first)
+  if(softFixed.has(slotIdx) && pendingSlot!==slotIdx) sel.disabled=true;
+  sel.onchange=(e)=>{
+    if(e.target.value===assignment[slotIdx]){ clearPending(); }
+    else { stageChange(slotIdx, e.target.value); }
+    render();
+  };
+  return sel;
+}
+
+/* =================== OVERVIEW =================== */
+const FLIGHTS=[
+  {code:"VS73",from:"Manchester (MAN)",to:"Orlando (MCO)",dep:"12:10 PM",arr:"4:10 PM",d:"Sat 5 Sep · ~9h · clocks back 5h",ac:"Airbus A350-1000",seats:"47B & 47C"},
+  {code:"VS74",from:"Orlando (MCO)",to:"Manchester (MAN)",dep:"8:30 PM",arr:"9:40 AM",d:"Sat 19 → Sun 20 Sep · overnight · clocks fwd 5h",ac:"Airbus A350-1000",seats:"47B & 47C"}
+];
+/* pull the first hex colour out of an activity's theme gradient for the dot */
+function dotColor(actId){
+  const m=(ACT[actId].theme||"").match(/#([0-9a-fA-F]{6})/);
+  return m?("#"+m[1]):"#888";
+}
+/* build a full-bleed coloured hero panel for the top of a tab */
+function tabHero(opts){
+  const el=ce("div","tabhero");
+  el.innerHTML=`<div class="thbg" style="background:${opts.bg}"></div><div class="thsheen"></div>
+    <div class="thglow">${opts.glow||""}</div>
+    <div class="thin">
+      <div class="thkick">${opts.kick||""}</div>
+      <h2>${opts.title}</h2>
+      ${opts.sub?`<p>${opts.sub}</p>`:""}
+      ${opts.stats?`<div class="thstats">${opts.stats.map(s=>`<div class="thstat"><b>${s.n}</b><span>${s.l}</span></div>`).join("")}</div>`:""}
+    </div>`;
+  return el;
+}
+/* make a card with a coloured left accent + themed header icon chip */
+function accentCard(accent, icon, title, sub){
+  const c=ce("div","ov-card accent");
+  c.style.setProperty("--accent",accent);
+  c.innerHTML=`<h3><span class="hicon" style="--hbg:${accent}">${icon}</span> ${title}</h3>${sub?`<div class="ovsub">${sub}</div>`:""}`;
+  return c;
+}
+function renderOverview(){
+  const m=$("#main");
+
+  // count days into the trip if mid-trip, else days to go
+  const now=new Date();
+  let heroStat;
+  if(now.getFullYear()===2026 && now.getMonth()===8 && now.getDate()>=4 && now.getDate()<=20){
+    heroStat=[{n:`Day ${now.getDate()-3}`, l:"of 17"},{n:"15", l:"nights"},{n:"10", l:"parks"}];
+  } else {
+    const target=new Date("2026-09-04T08:00:00Z");
+    const dd=Math.ceil((target-now)/(1000*60*60*24));
+    heroStat=[{n:(dd>0?dd:"🎉"), l:"days to go"},{n:"15", l:"nights"},{n:"10", l:"parks"}];
+  }
+  m.appendChild(tabHero({
+    bg:"linear-gradient(150deg,#7a2bd6,#3a1a6e)",
+    glow:"🗓️",
+    kick:"Jack & Ebony · Orlando 2026",
+    title:"Your Trip",
+    sub:"The plan at a glance — fixed days, editable days, your flights, car and dining all in one place.",
+    stats:heroStat
+  }));
+
+  // editable trip flow
+  let c=accentCard("var(--purple)","🗓️","The Plan at a Glance","🔒 days are fixed. On the ✎ editable days, change one dropdown at a time, then tap Save & recalculate — that day locks in (🔗) and the remaining free days re-sequence into the best balanced order around it. Save again to make a second or third change. The day-by-day guide updates to match.");
+  const flow=ce("div","tripflow");
+  SLOTS.forEach((s,i)=>{
+    const d=getDay(i);
+    const isPending = (pendingSlot===i);
+    const isSoft = softFixed.has(i);
+    const r=ce("div","tfrow"+(s.fixed?"":" editable")+(isPending?" pending":"")+(isSoft?" soft":""));
+    const left=ce("div","tfd");
+    left.innerHTML=`<div class="tfn">${s.num}</div><div class="tfm">${s.dow}</div>`;
+    const dot=ce("div","tfdot");
+    dot.style.background=dotColor(isPending?pendingAct:assignment[i]);
+    const body=ce("div","tft-wrap");
+    if(s.fixed){
+      body.innerHTML=`<div class="tft">${d.title}<small>🔒 fixed · ${shortSub(d)}</small></div>`;
+      body.style.cursor="pointer";
+      body.onclick=()=>{activeSeg="itinerary";activeDay=i;activeTab="plan";render();window.scrollTo({top:0,behavior:"smooth"});};
+    } else {
+      const sel=buildDaySelect(i);
+      sel.classList.add("flowselect");
+      const view=ce("button","flowview");
+      view.innerHTML="View ›";
+      view.onclick=()=>{activeSeg="itinerary";activeDay=i;activeTab="plan";render();window.scrollTo({top:0,behavior:"smooth"});};
+      const row=ce("div","flowedit");
+      row.appendChild(sel); row.appendChild(view);
+      body.appendChild(row);
+      // status line / actions
+      if(isPending){
+        const act=ce("div","flowactions");
+        const save=ce("button","savebtn"); save.innerHTML="✓ Save & recalculate";
+        save.onclick=()=>{savePending();render();};
+        const cancel=ce("button","cancelbtn"); cancel.innerHTML="Cancel";
+        cancel.onclick=()=>{clearPending();render();};
+        act.appendChild(save); act.appendChild(cancel);
+        body.appendChild(act);
+      } else if(isSoft){
+        const sub=ce("div","flowsub soft"); 
+        sub.innerHTML=`🔗 locked in · <span class="unlink">tap to unlock</span>`;
+        sub.querySelector(".unlink").onclick=()=>{unlockSoft(i);render();};
+        body.appendChild(sub);
+      } else {
+        const sub=ce("div","flowsub"); sub.textContent="✎ "+shortSub(d);
+        body.appendChild(sub);
+      }
+    }
+    r.appendChild(left); r.appendChild(dot); r.appendChild(body);
+    flow.appendChild(r);
+  });
+  c.appendChild(flow);
+  // controls + warnings
+  const ctl=ce("div","planctl");
+  if(pendingSlot!=null){
+    const hint=ce("div","pendhint");
+    hint.innerHTML=`✎ You've changed <b>${SLOTS[pendingSlot].dow} ${SLOTS[pendingSlot].num}</b> to <b>${ACT_NAME[pendingAct]}</b>. Tap <b>Save & recalculate</b> on that day to apply and re-balance the rest.`;
+    ctl.appendChild(hint);
+  }
+  const warn=balanceWarnings();
+  if(warn){ const w=ce("div","balwarn"); w.innerHTML="⚠️ "+warn; ctl.appendChild(w); }
+  if(softFixed.size>0){
+    const ub=ce("button","resetbtn light");
+    ub.innerHTML="🔓 Unlock all my changes (keep order)";
+    ub.onclick=()=>{softFixed.clear();render();};
+    ctl.appendChild(ub);
+  }
+  const rb=ce("button","resetbtn");
+  rb.innerHTML="↺ Reset to the original plan";
+  rb.onclick=()=>{resetPlan();render();};
+  ctl.appendChild(rb);
+  c.appendChild(ctl);
+  m.appendChild(c);
+
+  // flights
+  c=accentCard("#1f6fb2","✈️","Flights","Virgin Atlantic · Manchester ⇄ Orlando · Airbus A350-1000");
+  FLIGHTS.forEach(f=>{
+    const r=ce("div","flightrow");
+    r.innerHTML=`<div class="fcode">${f.code}</div>
+      <div class="froute"><div class="fr1">${f.from} → ${f.to}</div>
+        <div class="fr2">${f.d}</div>
+        <div class="fr2" style="margin-top:3px">🛩️ ${f.ac} · 💺 Seats ${f.seats}</div></div>
+      <div class="ftime"><b>${f.dep}</b>→ ${f.arr}</div>`;
+    c.appendChild(r);
+  });
+  m.appendChild(c);
+
+  // car hire (kept — useful, non-sensitive)
+  c=accentCard("#e08a3c","🚗","Car Hire","Hertz · Buick Encore (or similar) · Orlando MCO");
+  [["Pick-up","Sat 5 Sep · 5:10 PM · MCO Terminal A (A-Side)"],
+   ["Drop-off","Sat 19 Sep · 6:20 PM · MCO Terminal A (A-Side)"],
+   ["Tolls","PlatePass transponder — Florida is cashless"],
+   ["Before drop-off","Refuel near MCO to avoid Hertz's premium charge"]].forEach(([k,v])=>{
+    const r=ce("div","refline");
+    r.innerHTML=`<span class="rk">${k}</span><span class="rv" style="color:var(--ink-soft);font-family:inherit;font-weight:500">${v}</span>`;
+    c.appendChild(r);
+  });
+  m.appendChild(c);
+
+  // dining tracker — dates follow the activities as they move
+  c=accentCard("#c4399a","🍽️","Your Dining Wishlist","Each meal is tied to the activity it pairs with — so if you move a day, its dinner moves with it.");
+  function dateOfAct(actId){
+    const i=assignment.indexOf(actId);
+    return i>=0?(SLOTS[i].dow+" "+SLOTS[i].num):"—";
+  }
+  const dine=[
+    ["Biergarten","EPCOT · Germany pavilion","epcot",true],
+    ["Sci-Fi Dine-In","Hollywood Studios (dinner)","hollywood",true],
+    ["Rainforest Cafe","Disney Springs Marketplace","rest-springs",false],
+    ["Medieval Times","US-192 (Blizzard Beach day)","blizzard",false],
+    ["Olive Garden","I-Drive (Dave & Buster's day)","rest-db",false],
+    ["Señor Frog's","I-Drive (SeaWorld day)","seaworld",false],
+    ["Cheddar's Scratch Kitchen","I-Drive (Discovery Cove day)","discovery",false],
+    ["CiCi's Pizza","Near resort (Typhoon Lagoon day)","typhoon",false]
+  ];
+  dine.forEach(([n,where,actId,booked])=>{
+    const r=ce("div","refline");
+    r.innerHTML=`<span class="rk">${booked?'🎟️ ':''}${n}</span>
+      <span class="rv" style="color:var(--ink-soft);font-family:inherit;font-weight:500">${where} · <b style="color:var(--purple)">${dateOfAct(actId)}</b></span>`;
+    c.appendChild(r);
+  });
+  const dn=ce("div","legend");
+  dn.innerHTML=`🎟️ = your two requested specific-park dinners (book these in My Disney Experience well ahead). The rest sit near where you'll already be. Move a day in the planner above and its paired dinner date updates here automatically.`;
+  c.appendChild(dn);
+  m.appendChild(c);
+}
+
+/* =================== INFO (money & practical) =================== */
+function renderInfo(){
+  const m=$("#main");
+  let c;
+
+  m.appendChild(tabHero({
+    bg:"linear-gradient(150deg,#0fb5ba,#0a6b66)",
+    glow:"💡",
+    kick:"Money & Practical",
+    title:"Trip Info",
+    sub:"Everything you'll reach for on the day — budgets, live spend tracking, currency, your resort, and emergency numbers."
+  }));
+
+  // budget summary / spending guide
+  c=accentCard("var(--teal-dk)","💷","Spending Money Guide","Tickets, flights, hotel & car are all pre-paid — this covers on-the-ground costs only (food, parking, merch, tolls, tips), for two people.");
+  const bb=ce("div","bigbudget");
+  bb.innerHTML=`
+    <div class="bb"><div class="bbl">Daily average</div><div class="bbv">~$150</div></div>
+    <div class="bb"><div class="bbl">Whole trip est.</div><div class="bbv">~$2,300</div></div>
+    <div class="bb"><div class="bbl">Groceries (2 wks)</div><div class="bbv">~$150</div></div>
+    <div class="bb"><div class="bbl">Tolls total</div><div class="bbv">~$25</div></div>`;
+  c.appendChild(bb);
+  const leg=ce("div","legend");
+  leg.innerHTML=`These are sensible mid-range estimates for two adults, totalled per day so the figures add up. Self-catering breakfasts and supermarket water are the biggest money-savers. The trip estimate includes some bigger one-offs you've chosen — the <b>$300 Dave & Buster's game credit</b> and the <b>Sci-Fi Dine-In dinner (~$70pp)</b> — so it's higher than a bare-bones budget. <b>Parking is FREE at:</b> both Disney water parks (Typhoon Lagoon & Blizzard Beach), Disney Springs, Discovery Cove, and Dave & Buster's. <b>Parking is PAID (~$30) at:</b> the four Disney theme parks, Epic Universe, SeaWorld and Busch Gardens (though on the Busch day you take the free shuttle, so you'd only pay SeaWorld parking if at all). Tipping in the US is customary at <b>~18–20%</b> for table service.`;
+  c.appendChild(leg);
+  m.appendChild(c);
+
+  // ---- live spending tracker summary ----
+  c=accentCard("#5b3fa0","📊","Spending Tracker","Log what you actually spend on each day's Budget tab — it adds up here so you can see how you're tracking against the estimate. Saved on your device.");
+  let estUSD=0, actUSD=0, daysLogged=0;
+  SLOTS.forEach((s,i)=>{
+    const b=ACT[assignment[i]].budget;
+    if(b.cur!=="$") return;
+    const est=parseInt((b.total.match(/\d+/)||[0])[0],10);
+    estUSD+=est;
+    if(spend[i]!=null){ actUSD+=spend[i]; daysLogged++; }
+  });
+  const bb2=ce("div","bigbudget");
+  bb2.innerHTML=`
+    <div class="bb"><div class="bbl">Logged so far</div><div class="bbv">$${actUSD}</div></div>
+    <div class="bb"><div class="bbl">Days logged</div><div class="bbv">${daysLogged}/15</div></div>`;
+  c.appendChild(bb2);
+  const pct = estUSD>0 ? Math.min(100, Math.round(actUSD/estUSD*100)) : 0;
+  const bar=ce("div","spendbar");
+  bar.innerHTML=`<div class="spendbarfill" style="width:${pct}%"></div>`;
+  c.appendChild(bar);
+  const sl=ce("div","legend");
+  if(daysLogged===0){
+    sl.innerHTML=`No spending logged yet. As the trip goes on, pop your actual daily total into each day's <b>Budget</b> tab and watch it build here against the ~$${estUSD} on-ground estimate.`;
+  } else {
+    sl.innerHTML=`You've logged <b>$${actUSD}</b> across ${daysLogged} day${daysLogged>1?'s':''}. The full on-ground estimate for all 15 days is <b>~$${estUSD}</b>. Keep logging each day to stay on top of it.`;
+  }
+  c.appendChild(sl);
+  const rbS=ce("button","resetbtn light");
+  rbS.innerHTML="↺ Clear all logged spending";
+  rbS.onclick=()=>{ if(confirm("Clear all the spending you've logged?")){ spend={}; saveStore(); render(); } };
+  c.appendChild(rbS);
+  m.appendChild(c);
+
+  // ---- resort / home base card ----
+  c=accentCard("#2f8f6b","🏝️","Your Home Base","Holiday Inn Club Vacations at Orange Lake Resort — your apartment for 14 nights");
+  [["Address","8505 W Irlo Bronson Memorial Hwy, Kissimmee, FL 34747"],
+   ["Apartment","2-bedroom self-catering villa"],
+   ["Check-in","Sat 5 Sep · from ~4 PM"],
+   ["Check-out","Sat 19 Sep · by ~10–11 AM"],
+   ["On-site","Multiple pools, lazy river, mini-golf, water sports, restaurants & bars"]].forEach(([k,v])=>{
+    const r=ce("div","refline");
+    r.innerHTML=`<span class="rk">${k}</span><span class="rv" style="color:var(--ink-soft);font-family:inherit;font-weight:500;text-align:right;max-width:62%">${v}</span>`;
+    c.appendChild(r);
+  });
+  const rmap=ce("a","maplink"); rmap.href="https://www.google.com/maps/dir/?api=1&destination=Holiday+Inn+Club+Vacations+Orange+Lake+Resort+Kissimmee"; rmap.target="_blank"; rmap.rel="noopener";
+  rmap.innerHTML="🗺️ Navigate home to the resort"; rmap.style.marginTop="12px";
+  c.appendChild(rmap);
+  m.appendChild(c);
+
+  // ---- currency quick reference ----
+  c=accentCard("#e08a3c","💱","Currency Quick Reference","Rough guide at ~£1 = $1.33 (June 2026 — it'll drift by September, so treat as approximate). Handy for snap conversions in a shop or restaurant.");
+  const RATE=1.33;
+  const tbl=ce("div","curtable");
+  let html2=`<div class="currow curhead"><span>US Dollars</span><span>≈ Pounds</span></div>`;
+  [5,10,20,50,100,150].forEach(usd=>{
+    const gbp=(usd/RATE);
+    html2+=`<div class="currow"><span>$${usd}</span><span>≈ £${gbp.toFixed(2)}</span></div>`;
+  });
+  tbl.innerHTML=html2;
+  c.appendChild(tbl);
+  const cnote=ce("div","legend");
+  cnote.innerHTML=`Quick mental maths: <b>knock off a quarter</b> from a dollar price to get roughly the pounds (e.g. $40 ≈ £30). Remember US menu/shelf prices usually <b>exclude tax</b> (~6.5% in Osceola County) and table service expects <b>~18–20% tip</b> on top — so a "$40" meal is really ~£35+ once you're done.`;
+  c.appendChild(cnote);
+  m.appendChild(c);
+
+  // ---- emergency & practical info ----
+  c=accentCard("#c0392b","🆘","Emergency & Practical Info","You'll almost certainly never need this — but if you do, it's all here. Tap a number to call.");
+  const EM=[
+   ["🚨 Emergency (police/fire/ambulance)","911","tel:911"],
+   ["🏥 Nearest ER — AdventHealth Kissimmee","(407) 846-4343","tel:+14078464343","2450 N Orange Blossom Trail · 24/7 hospital ER"],
+   ["⚕️ Urgent care — Centra Care Orange Lake","(407) 465-0846","tel:+14074650846","8201 W Irlo Bronson Hwy · <1 mile from resort · 8am–8pm, non-emergencies"],
+   ["🛂 UK Consulate (Orlando area / Miami)","+1 305-374-1522","tel:+13053741522","British Consulate-General, nearest to Florida"],
+   ["🛡️ Travel insurance line","Add your policy number & 24-hr line","",  "Fill this in before you travel"],
+   ["📞 Dialling","UK→US: +1 then number · US→UK: 011 44 then number (drop the 0)","",""]
+  ];
+  EM.forEach(([label,num,href,sub])=>{
+    const r=ce("div","emrow");
+    const right = href ? `<a href="${href}" class="emnum">${num}</a>` : `<span class="emnum static">${num}</span>`;
+    r.innerHTML=`<div class="emlabel">${label}${sub?`<div class="emsub">${sub}</div>`:""}</div>${right}`;
+    c.appendChild(r);
+  });
+  const enote=ce("div","legend");
+  enote.innerHTML=`In a genuine life-threatening emergency always call <b>911</b> first. For minor things (a fever, an ear infection, a sprain) <b>Centra Care</b> on your doorstep is far cheaper and faster than a hospital ER — but in the US, even urgent care isn't free, so keep your travel-insurance details to hand and keep receipts for any claim.`;
+  c.appendChild(enote);
+  m.appendChild(c);
+
+  m.appendChild(buildArrivalChecklist());
+}
+
+/* arrival-day checklist (its own card so it can be reused) */
+function buildArrivalChecklist(){
+  const c=accentCard("#1f6fb2","🛬","Arrival Day Checklist","The most logistically loaded day — tick these off on Sat 5 Sep as you go. Saved on your device.");
+  const items=[
+   "Complete US immigration & collect bags at MCO",
+   "Pick up Hertz car (Terminal A / A-Side, ~5:10 PM)",
+   "Decide on the PlatePass toll plan at the desk",
+   "Set sat-nav / Google Maps for the Walmart on W US-192",
+   "Big grocery shop — breakfasts, snacks, cases of water, sun cream",
+   "Drive to Orange Lake Resort & check in",
+   "Unpack the essentials & fill the fridge/freezer",
+   "Put a case of water + sun cream in the car for tomorrow",
+   "Set alarms — Typhoon Lagoon in the morning",
+   "Early night to beat the jet lag!"
+  ];
+  items.forEach((item,ii)=>{
+    const key=`arrival-${ii}`;
+    const done=checkState[key];
+    const row=ce("div","check"+(done?" done":""));
+    row.innerHTML=`<div class="box">${done?'✓':''}</div><div class="ct">${item}</div>`;
+    row.onclick=()=>{checkState[key]=!checkState[key];render();};
+    c.appendChild(row);
+  });
+  return c;
+}
+const PACK=[
+  ["📄 Documents","Passports","ESTA approved","Flight confirmations (VS73/VS74)","Hertz car voucher","Hotel + Virgin refs (kept private)","Travel insurance docs","Driving licence (UK) for car hire"],
+  ["💳 Money","Some US dollars cash (tips)","Travel debit/credit card","Notify bank of travel","Toll plan decision (Hertz PlatePass)"],
+  ["📱 Apps to download","My Disney Experience","Universal Orlando Resort","Discovery Cove / SeaWorld","Google Maps (offline area saved)","Weather app"],
+  ["☀️ Florida heat kit","High-factor sun cream","Reusable water bottles ×2","Hats / caps","Sunglasses","After-sun / aloe","Light rain ponchos (PM storms)"],
+  ["🏊 Water park days","Swimwear ×2 each","Water shoes","Quick-dry towels","Waterproof phone pouch","Goggles"],
+  ["👕 Clothing","Light breathable clothes","Comfortable walking trainers ×2","One smart-casual outfit","Light layer for cold AC indoors","Halloween party costume bits (8 Sep)"],
+  ["🔌 Tech","US plug adaptors ×2","Power bank","Charging cables","Headphones"]
+];
+function renderPacking(){
+  const m=$("#main");
+  // count packed for hero stat
+  let packTotal=0, packDone=0;
+  PACK.forEach((grp,gi)=>{ grp.slice(1).forEach((item,ii)=>{ packTotal++; if(checkState[`${gi}-${ii}`]) packDone++; }); });
+  m.appendChild(tabHero({
+    bg:"linear-gradient(150deg,#6a2cc4,#3a1a6e)",
+    glow:"🧳",
+    kick:"Pack Smart",
+    title:"Trip Essentials",
+    sub:"Tap items to tick them off as you pack. Tailored for September in Florida — hot, humid, with regular afternoon storms.",
+    stats:[{n:`${packDone}/${packTotal}`, l:"packed"}]
+  }));
+  const PACKCOL=["#1f6fb2","#2f8f6b","#7a2bd6","#e08a3c","#13a3c4","#c0392b","#5b3fa0"];
+  PACK.forEach((grp,gi)=>{
+    const col=PACKCOL[gi%PACKCOL.length];
+    const c=ce("div","ov-card accent");
+    c.style.setProperty("--accent",col);
+    c.innerHTML=`<h3 style="font-size:17px"><span class="hicon" style="--hbg:${col}">${grp[0].split(" ")[0]}</span> ${grp[0].split(" ").slice(1).join(" ")}</h3>`;
+    grp.slice(1).forEach((item,ii)=>{
+      const key=`${gi}-${ii}`;
+      const done=checkState[key];
+      const row=ce("div","check"+(done?" done":""));
+      row.innerHTML=`<div class="box" style="${done?`background:${col};border-color:${col}`:`border-color:${col}`}">${done?'✓':''}</div><div class="ct">${item}</div>`;
+      row.onclick=()=>{checkState[key]=!checkState[key];render();};
+      c.appendChild(row);
+    });
+    m.appendChild(c);
+  });
+  // pro tips
+  const tips=accentCard("var(--gold)","⭐","Insider Tips","");
+  const tl=ce("div","legend");
+  tl.innerHTML=`
+    • <b>Rope drop</b> the headliner days (Epic Universe, Hollywood Studios, Animal Kingdom) — being at the gate for opening saves hours of queuing.<br><br>
+    • <b>Afternoon storms</b> are common and usually brief — plan indoor rides/shows or a meal around 2–4 PM, then carry on.<br><br>
+    • <b>Hydrate constantly</b> — refill bottles at water fountains; Florida heat is no joke.<br><br>
+    • <b>Toll roads</b> are cashless — sort your Hertz PlatePass or you'll get billed back with admin fees. Most park days are toll-free anyway.<br><br>
+    • <b>Book your two key meals</b> (Biergarten & Sci-Fi Dine-In) in My Disney Experience as early as the window allows — they fill fast.<br><br>
+    • <b>Self-catering wins</b> — big breakfasts at the apartment + supermarket water = serious savings over two weeks.`;
+  tips.appendChild(tl);
+  m.appendChild(tips);
+}
+
+
+/* =================== RIDES & SHOWS DATABASE =================== */
+/* thrill: 1=gentle/family, 2=moderate, 3=big thrill/coaster
+   wet: true if you may get wet  | indoor: true if indoors
+   closed: true if closed during the Sep 2026 trip (with note) */
+const PARKS=[
+ {key:"magic", name:"Magic Kingdom", emoji:"🏰", color:"#e84393",
+  rides:[
+   {n:"TRON Lightcycle / Run",t:3,wet:false,indoor:false,note:"Coaster · virtual queue"},
+   {n:"Seven Dwarfs Mine Train",t:2,wet:false,indoor:false,note:"Family coaster · long queues"},
+   {n:"Space Mountain",t:3,wet:false,indoor:true,note:"Indoor coaster in the dark"},
+   {n:"Big Thunder Mountain Railroad",t:2,wet:false,indoor:false,note:"Runaway-mine coaster"},
+   {n:"Splash-free: Tiana's Bayou Adventure",t:2,wet:true,indoor:false,note:"Log flume — you WILL get wet"},
+   {n:"Pirates of the Caribbean",t:1,wet:false,indoor:true,note:"Gentle boat ride"},
+   {n:"Haunted Mansion",t:1,wet:false,indoor:true,note:"Spooky-but-gentle dark ride"},
+   {n:"Jungle Cruise",t:1,wet:false,indoor:false,note:"Comedy boat tour"},
+   {n:"Peter Pan's Flight",t:1,wet:false,indoor:true,note:"Gentle · long queues"},
+   {n:"it's a small world",t:1,wet:false,indoor:true,note:"Classic boat ride"},
+   {n:"Many Adventures of Winnie the Pooh",t:1,wet:false,indoor:true,note:"Gentle dark ride"},
+   {n:"Mad Tea Party",t:2,wet:false,indoor:false,note:"Spinning teacups"},
+   {n:"The Barnstormer",t:2,wet:false,indoor:false,note:"Kid coaster"},
+   {n:"Buzz Lightyear's Space Ranger Spin",t:1,wet:false,indoor:true,note:"Interactive shooter"},
+   {n:"Tomorrowland Speedway",t:2,wet:false,indoor:false,note:"Drive-your-own race cars"},
+   {n:"Astro Orbiter",t:2,wet:false,indoor:false,note:"Rockets, high up"},
+   {n:"Dumbo the Flying Elephant",t:1,wet:false,indoor:false,note:"Gentle spinner"},
+   {n:"The Magic Carpets of Aladdin",t:1,wet:false,indoor:false,note:"Gentle spinner"},
+   {n:"Prince Charming Regal Carrousel",t:1,wet:false,indoor:false,note:"Classic carousel"},
+   {n:"Walt Disney World Railroad",t:1,wet:false,indoor:false,note:"Steam train — full loop (Frontierland stn closed)"},
+   {n:"Tomorrowland Transit Authority PeopleMover",t:1,wet:false,indoor:false,note:"Relaxing overview ride"},
+   {n:"Mickey's PhilharMagic",t:1,wet:false,indoor:true,note:"4-D film — good storm shelter"},
+   {n:"The Hall of Presidents",t:1,wet:false,indoor:true,note:"Audio-animatronic show — AC, storm-safe"},
+   {n:"Swiss Family Treehouse",t:1,wet:false,indoor:false,note:"Walk-through treehouse (lots of stairs)"},
+   {n:"Tom Sawyer Island / Liberty Square Riverboat",t:1,wet:false,indoor:false,closed:true,note:"CLOSED permanently — Beyond Big Thunder expansion"},
+   {n:"Walt Disney's Carousel of Progress",t:1,wet:false,indoor:true,closed:true,note:"CLOSED from 6 Jul 2026 for refurbishment"}
+  ],
+  shows:[
+   {n:"Happily Ever After (fireworks)",time:"~9:00 PM",indoor:false,status:"open",note:"Castle nighttime spectacular"},
+   {n:"Festival of Fantasy Parade",time:"~3:00 PM",indoor:false,status:"open",note:"Daytime parade"},
+   {n:"Disney Adventure Friends Cavalcade",time:"Various",indoor:false,status:"open",note:"Mini character processions"},
+   {n:"Country Bear Musical Jamboree",time:"Daily, rotating",indoor:true,status:"open",note:"Reopened with new show"}
+  ]},
+
+ {key:"epcot", name:"EPCOT", emoji:"🌍", color:"#5b3fa0",
+  rides:[
+   {n:"Guardians of the Galaxy: Cosmic Rewind",t:3,wet:false,indoor:true,note:"Coaster · virtual queue at 7 AM"},
+   {n:"Test Track",t:3,wet:false,indoor:true,note:"High-speed · check for reopening after refresh"},
+   {n:"Soarin' Across America",t:1,wet:false,indoor:true,note:"Gentle flight simulator (renamed May 2026)"},
+   {n:"Frozen Ever After",t:1,wet:false,indoor:true,note:"Gentle boat ride (Norway)"},
+   {n:"Remy's Ratatouille Adventure",t:1,wet:false,indoor:true,note:"Trackless dark ride (France)"},
+   {n:"Mission: SPACE",t:3,wet:false,indoor:true,note:"Centrifuge sim — orange=intense, green=mild"},
+   {n:"Spaceship Earth",t:1,wet:false,indoor:true,note:"Gentle ride inside the big golf ball"},
+   {n:"The Seas with Nemo & Friends",t:1,wet:false,indoor:true,note:"Gentle, aquarium"},
+   {n:"Living with the Land",t:1,wet:false,indoor:true,note:"Boat ride through greenhouses"},
+   {n:"Journey Into Imagination with Figment",t:1,wet:false,indoor:true,note:"Gentle dark ride"},
+   {n:"Gran Fiesta Tour (Mexico)",t:1,wet:false,indoor:true,note:"Gentle boat ride"}
+  ],
+  shows:[
+   {n:"Luminous The Symphony of Us (fireworks)",time:"~9:00 PM",indoor:false,status:"open",note:"Nighttime show over World Showcase Lagoon"},
+   {n:"Food & Wine Festival booths",time:"From 11:00 AM",indoor:false,status:"open",note:"Seasonal — running in September"},
+   {n:"Impressions de France / Beauty & Beast Sing-Along",time:"Rotating",indoor:true,status:"open",note:"France pavilion (reopened May 2026)"},
+   {n:"Canada Far & Wide (360° film)",time:"Continuous",indoor:true,status:"open",note:"Good storm shelter"},
+   {n:"Awesome Planet (film)",time:"Continuous",indoor:true,status:"open",note:"Short Earth film"}
+  ]},
+
+ {key:"hollywood", name:"Hollywood Studios", emoji:"🎬", color:"#c0392b",
+  rides:[
+   {n:"The Twilight Zone Tower of Terror",t:3,wet:false,indoor:true,note:"⭐ Your favourite! Drop tower"},
+   {n:"Rock 'n' Roller Coaster (→ Muppets)",t:3,wet:false,indoor:true,closed:true,note:"Closed for Muppets retheme — targeted summer 2026 reopen, CONFIRM for your dates"},
+   {n:"Slinky Dog Dash",t:2,wet:false,indoor:false,note:"Family coaster (Toy Story Land)"},
+   {n:"Star Wars: Rise of the Resistance",t:2,wet:false,indoor:true,note:"Epic dark ride — long queues"},
+   {n:"Millennium Falcon: Smugglers Run",t:2,wet:false,indoor:true,note:"Flight simulator"},
+   {n:"Mickey & Minnie's Runaway Railway",t:1,wet:false,indoor:true,note:"Trackless family dark ride"},
+   {n:"Toy Story Mania!",t:1,wet:false,indoor:true,note:"Interactive 4-D shooter"},
+   {n:"Alien Swirling Saucers",t:1,wet:false,indoor:false,note:"Gentle spinner"},
+   {n:"Star Tours – The Adventures Continue",t:2,wet:false,indoor:true,note:"3-D motion simulator"}
+  ],
+  shows:[
+   {n:"Fantasmic!",time:"~8:30/9:30 PM",indoor:false,status:"open",note:"Nighttime water & fireworks show"},
+   {n:"Indiana Jones Epic Stunt Spectacular",time:"Several daily",indoor:false,status:"open",note:"Live stunt show"},
+   {n:"Beauty and the Beast – Live on Stage",time:"Several daily",indoor:false,status:"open",note:"Musical (reopened May 2026)"},
+   {n:"Disney Jr. Mickey Mouse Clubhouse Live!",time:"Several daily",indoor:true,status:"open",note:"For little ones"},
+   {n:"Wonderful World of Animation",time:"Nightly",indoor:false,status:"open",note:"Projection show"}
+  ]},
+
+ {key:"animal", name:"Animal Kingdom", emoji:"🐘", color:"#4f7d2e",
+  rides:[
+   {n:"Avatar Flight of Passage",t:3,wet:false,indoor:true,note:"⭐ 3-D banshee flight — rope-drop it!"},
+   {n:"Expedition Everest",t:3,wet:false,indoor:false,note:"Big coaster with a yeti"},
+   {n:"Na'vi River Journey",t:1,wet:false,indoor:true,note:"Gentle boat ride (Pandora)"},
+   {n:"Kilimanjaro Safaris",t:1,wet:false,indoor:false,note:"Real animal safari — go early"},
+   {n:"Kali River Rapids",t:2,wet:true,indoor:false,note:"Raft ride — you WILL get soaked"},
+   {n:"Gorilla Falls Exploration Trail",t:1,wet:false,indoor:false,note:"Walking animal trail"},
+   {n:"Maharajah Jungle Trek",t:1,wet:false,indoor:false,note:"Walking animal trail (tigers)"},
+   {n:"Wildlife Express Train → Bluey's Wild World",t:1,wet:false,indoor:false,note:"Train to the new Bluey's Wild World (opened May 2026)"},
+   {n:"DINOSAUR",t:2,wet:false,indoor:true,closed:true,note:"CLOSED permanently Feb 2026 — becoming an Indiana Jones ride (2027)"},
+   {n:"TriceraTop Spin",t:1,wet:false,indoor:false,closed:true,note:"CLOSED — DinoLand replaced by Tropical Americas"}
+  ],
+  shows:[
+   {n:"Festival of the Lion King",time:"Several daily",indoor:true,status:"open",note:"Superb live show — air-conditioned"},
+   {n:"Finding Nemo: The Big Blue... and Beyond!",time:"Several daily",indoor:true,status:"open",note:"Musical"},
+   {n:"Feathered Friends in Flight (bird show)",time:"Several daily",indoor:false,status:"open",note:"Free-flying birds"},
+   {n:"It's Tough to be a Bug!",time:"Continuous",indoor:true,status:"open",note:"4-D film (under the Tree of Life)"}
+  ]},
+
+ {key:"epic", name:"Epic Universe", emoji:"🌌", color:"#7a2bd6",
+  rides:[
+   {n:"Stardust Racers",t:3,wet:false,indoor:false,note:"Duelling launch coaster (Celestial Park)"},
+   {n:"Mario Kart: Bowser's Challenge",t:2,wet:false,indoor:true,note:"AR dark ride — huge queues"},
+   {n:"Mine-Cart Madness",t:3,wet:false,indoor:false,note:"Donkey Kong coaster"},
+   {n:"Yoshi's Adventure",t:1,wet:false,indoor:false,note:"Gentle family ride (Super Nintendo World)"},
+   {n:"Harry Potter: Battle at the Ministry",t:2,wet:false,indoor:true,note:"Ministry of Magic dark ride"},
+   {n:"Hiccup's Wing Gliders",t:2,wet:false,indoor:false,note:"Family launch coaster (Dragon)"},
+   {n:"Fyre Drill",t:1,wet:true,indoor:false,note:"Interactive water ride (Isle of Berk)"},
+   {n:"Dragon Racer's Rally",t:2,wet:false,indoor:false,note:"Spinning thrill ride"},
+   {n:"Curse of the Werewolf",t:2,wet:false,indoor:true,note:"Spinning coaster (Dark Universe)"},
+   {n:"Monsters Unchained",t:2,wet:false,indoor:true,note:"Dark ride (Dark Universe)"},
+   {n:"Constellation Carousel",t:1,wet:false,indoor:false,note:"Gentle carousel (Celestial Park)"}
+  ],
+  shows:[
+   {n:"Le Cirque Arcanus",time:"Several daily",indoor:true,status:"open",note:"Wizarding World stage show"},
+   {n:"The Untrainable Dragon",time:"Several daily",indoor:true,status:"open",note:"Live stage show (Isle of Berk)"},
+   {n:"Celestial Park nighttime show",time:"Nightly",indoor:false,status:"open",note:"Fountains & lights"}
+  ]},
+
+ {key:"seaworld", name:"SeaWorld", emoji:"🐋", color:"#1565c0",
+  rides:[
+   {n:"Mako",t:3,wet:false,indoor:false,note:"Florida's tallest hypercoaster"},
+   {n:"Kraken",t:3,wet:false,indoor:false,note:"Floorless coaster"},
+   {n:"Manta",t:3,wet:false,indoor:false,note:"Flying coaster"},
+   {n:"Ice Breaker",t:3,wet:false,indoor:false,note:"Launch coaster"},
+   {n:"Pipeline: The Surf Coaster",t:3,wet:false,indoor:false,note:"Stand-up surf coaster"},
+   {n:"Penguin Trek",t:2,wet:false,indoor:true,note:"Family coaster + penguins"},
+   {n:"Journey to Atlantis",t:2,wet:true,indoor:false,note:"Water coaster — you'll get wet"},
+   {n:"Infinity Falls",t:2,wet:true,indoor:false,note:"River-rapids ride — tallest drop of its kind, you'll get soaked"},
+   {n:"SEAQuest: Legends of the Deep",t:2,wet:false,indoor:true,note:"New for 2026 — suspended dark ride (confirm open on the day)"},
+   {n:"Expedition Odyssey",t:1,wet:false,indoor:true,note:"Flying-theatre ride (Arctic)"},
+   {n:"Sea Carousel",t:1,wet:false,indoor:false,note:"Gentle carousel"},
+   {n:"Manatee / Dolphin / Penguin habitats",t:1,wet:false,indoor:true,note:"Walk-through animal exhibits"}
+  ],
+  shows:[
+   {n:"Dolphin Days",time:"Several daily",indoor:false,status:"open",note:"Dolphin presentation"},
+   {n:"Orca Encounter",time:"Several daily",indoor:false,status:"open",note:"Killer whale show"},
+   {n:"Sea Lions Tonight / Clyde & Seamore",time:"Several daily",indoor:false,status:"open",note:"Comedy sea-lion show"},
+   {n:"Pets Ahoy",time:"Several daily",indoor:true,status:"open",note:"Rescue-animal show — AC"}
+  ]},
+
+ {key:"busch", name:"Busch Gardens Tampa", emoji:"🦁", color:"#b5651d",
+  rides:[
+   {n:"Iron Gwazi",t:3,wet:false,indoor:false,note:"⭐ World-class hybrid coaster"},
+   {n:"SheiKra",t:3,wet:false,indoor:false,note:"Dive coaster — 90° drop"},
+   {n:"Montu",t:3,wet:false,indoor:false,note:"Inverted coaster"},
+   {n:"Kumba",t:3,wet:false,indoor:false,note:"Classic looping coaster"},
+   {n:"Cheetah Hunt",t:3,wet:false,indoor:false,note:"Launch coaster"},
+   {n:"Phoenix Rising",t:2,wet:false,indoor:false,note:"Family coaster"},
+   {n:"Tigris",t:3,wet:false,indoor:false,note:"Triple-launch coaster"},
+   {n:"Cobra's Curse",t:2,wet:false,indoor:false,note:"Spinning family coaster"},
+   {n:"Falcon's Fury",t:3,wet:false,indoor:false,note:"335-ft drop tower — tips you face-down"},
+   {n:"Serengeti Flyer",t:3,wet:false,indoor:false,note:"Giant screaming swing — huge arcs"},
+   {n:"Stanley Falls Flume",t:2,wet:true,indoor:false,note:"Log flume — get wet"},
+   {n:"Congo River Rapids",t:2,wet:true,indoor:false,note:"Raft ride — get soaked"},
+   {n:"Serengeti Safari / train",t:1,wet:false,indoor:false,note:"Animal viewing — giraffes, rhinos"},
+   {n:"Cheetah Run / animal exhibits",t:1,wet:false,indoor:false,note:"Walk-through habitats"}
+  ],
+  shows:[
+   {n:"Animal presentations",time:"Several daily",indoor:false,status:"open",note:"Check the app on the day"},
+   {n:"Live entertainment / seasonal shows",time:"Varies",indoor:false,status:"open",note:"Schedule varies by date"}
+  ]},
+
+ {key:"typhoon", name:"Typhoon Lagoon", emoji:"🌊", color:"#13a3c4",
+  rides:[
+   {n:"Surf Pool",t:1,wet:true,indoor:false,note:"Huge wave pool"},
+   {n:"Crush 'n' Gusher",t:2,wet:true,indoor:false,note:"Water coaster"},
+   {n:"Humunga Kowabunga",t:3,wet:true,indoor:false,note:"Steep speed slides"},
+   {n:"Castaway Creek",t:1,wet:true,indoor:false,note:"Lazy river"},
+   {n:"Miss Adventure Falls",t:1,wet:true,indoor:false,note:"Family raft ride"},
+   {n:"Gangplank Falls",t:2,wet:true,indoor:false,note:"Family raft ride"},
+   {n:"Storm Slides",t:2,wet:true,indoor:false,note:"Body slides"}
+  ],
+  shows:[]},
+
+ {key:"blizzard", name:"Blizzard Beach", emoji:"❄️", color:"#2aa8d8",
+  rides:[
+   {n:"Summit Plummet",t:3,wet:true,indoor:false,note:"One of the world's tallest free-fall slides"},
+   {n:"Slush Gusher",t:3,wet:true,indoor:false,note:"Steep speed slide"},
+   {n:"Teamboat Springs",t:2,wet:true,indoor:false,note:"Family white-water raft"},
+   {n:"Cross Country Creek",t:1,wet:true,indoor:false,note:"Lazy river"},
+   {n:"Melt-Away Bay",t:1,wet:true,indoor:false,note:"Wave pool"},
+   {n:"Toboggan Racers",t:2,wet:true,indoor:false,note:"8-lane mat racer"},
+   {n:"Runoff Rapids",t:2,wet:true,indoor:false,note:"Tube slides"},
+   {n:"Downhill Double Dipper",t:3,wet:true,indoor:false,note:"Racing speed slides"}
+  ],
+  shows:[]}
+];
+
+const THRILL=[
+ {lvl:1,label:"Gentle / Family",color:"#3a9d8e",icon:"😊"},
+ {lvl:2,label:"Moderate",color:"#e08a3c",icon:"😮"},
+ {lvl:3,label:"Big Thrill",color:"#c0392b",icon:"🤯"}
+];
+let ridesPark="magic";       // selected park
+let ridesFilter=0;            // 0=all, else thrill lvl
+
+function renderRides(){
+  const m=$("#main");
+
+  // park selector first
+  const psel=ce("div","parkpills");
+  PARKS.forEach(p=>{
+    const b=ce("button","parkpill"+(ridesPark===p.key?" on":""));
+    b.innerHTML=`${p.emoji} ${p.name}`;
+    if(ridesPark===p.key) b.style.background=p.color;
+    b.onclick=()=>{ridesPark=p.key;ridesFilter=0;render();};
+    psel.appendChild(b);
+  });
+  m.appendChild(psel);
+
+  const park=PARKS.find(p=>p.key===ridesPark);
+
+  // park-themed hero with live stats
+  const total=park.rides.length;
+  const closedN=park.rides.filter(r=>r.closed).length;
+  const thrillN=park.rides.filter(r=>r.t===3).length;
+  const wetN=park.rides.filter(r=>r.wet).length;
+  const indoorN=park.rides.filter(r=>r.indoor).length;
+  m.appendChild(tabHero({
+    bg:park.color,
+    glow:park.emoji,
+    kick:"Rides & Shows",
+    title:park.name,
+    sub:"Grouped by thrill level, with 💧 wet, 🏠 indoor and ⛔ closed flags so you can plan around the heat and storms. Tap a ride to tick it off.",
+    stats:[
+      {n:total, l:"rides"},
+      {n:thrillN, l:"big thrills"},
+      {n:wetN, l:"get wet"},
+      {n:indoorN, l:"indoor"}
+    ]
+  }));
+
+  // thrill filter
+  const fil=ce("div","thrillfilter");
+  const allb=ce("button","tf"+(ridesFilter===0?" on":""));
+  allb.textContent="All rides";
+  if(ridesFilter===0) allb.style.background=park.color;
+  allb.onclick=()=>{ridesFilter=0;render();};
+  fil.appendChild(allb);
+  THRILL.forEach(t=>{
+    const b=ce("button","tf"+(ridesFilter===t.lvl?" on":""));
+    b.innerHTML=`${t.icon} ${t.label}`;
+    if(ridesFilter===t.lvl) b.style.background=t.color;
+    b.onclick=()=>{ridesFilter=t.lvl;render();};
+    fil.appendChild(b);
+  });
+  m.appendChild(fil);
+
+  // legend
+  const leg=ce("div","rideslegend");
+  leg.innerHTML=`<span>💧 may get wet</span><span>🏠 indoor (storm-safe)</span><span>☀️ outdoor</span><span>⛔ closed during your trip</span>`;
+  m.appendChild(leg);
+
+  // rides grouped by thrill
+  const card=ce("div","ov-card accent");
+  card.style.setProperty("--accent",park.color);
+  card.innerHTML=`<h3><span class="hicon" style="--hbg:${park.color}">${park.emoji}</span> Rides</h3>`;
+  let shown=0;
+  THRILL.forEach(t=>{
+    if(ridesFilter!==0 && ridesFilter!==t.lvl) return;
+    const group=park.rides.filter(r=>r.t===t.lvl);
+    if(!group.length) return;
+    const gh=ce("div","ridegrouphead");
+    gh.innerHTML=`<span class="tdot" style="background:${t.color}"></span> ${t.icon} ${t.label} <span class="gcount">${group.length}</span>`;
+    card.appendChild(gh);
+    group.forEach((r,ri)=>{
+      const key=`ride-${park.key}-${t.lvl}-${ri}`;
+      const done=checkState[key];
+      const row=ce("div","ride"+(done?" done":"")+(r.closed?" closed":""));
+      const flags=`${r.wet?'<span class="rf wet">💧</span>':''}${r.indoor?'<span class="rf in">🏠</span>':'<span class="rf out">☀️</span>'}${r.closed?'<span class="rf cl">⛔</span>':''}`;
+      row.innerHTML=`<div class="rbox" style="${done?`background:${park.color};border-color:${park.color}`:`border-color:${park.color}`}">${done?'✓':''}</div>
+        <div class="rinfo"><div class="rn">${r.n} ${flags}</div><div class="rd">${r.note}</div></div>`;
+      if(!r.closed) row.onclick=()=>{checkState[key]=!checkState[key];render();};
+      card.appendChild(row);
+      shown++;
+    });
+  });
+  if(shown===0){ const e=ce("div","rd"); e.style.padding="10px"; e.textContent="No rides at this filter."; card.appendChild(e); }
+  m.appendChild(card);
+
+  // shows
+  if(park.shows && park.shows.length){
+    const sc=ce("div","ov-card accent");
+    sc.style.setProperty("--accent",park.color);
+    sc.innerHTML=`<h3><span class="hicon" style="--hbg:${park.color}">🎭</span> Shows</h3>
+      <div class="ovsub">Live shows & entertainment. Status is for your September 2026 dates — confirm exact times on the app.</div>`;
+    park.shows.forEach(s=>{
+      const row=ce("div","showrow");
+      const stat = s.status==="closed"?`<span class="sclosed">CLOSED</span>`:`<span class="sopen">OPEN</span>`;
+      const env = s.indoor?'🏠':'☀️';
+      row.innerHTML=`<div class="showic">${env}</div>
+        <div class="showinfo"><div class="sn">${s.n} ${stat}</div><div class="sd">🕑 ${s.time} · ${s.note}</div></div>`;
+      sc.appendChild(row);
+    });
+    m.appendChild(sc);
+  } else {
+    const sc=ce("div","ov-card accent");
+    sc.style.setProperty("--accent",park.color);
+    sc.innerHTML=`<h3><span class="hicon" style="--hbg:${park.color}">🎭</span> Shows</h3><div class="ovsub">No scheduled stage shows — it's a water park! Just slides, pools and the lazy river.</div>`;
+    m.appendChild(sc);
+  }
+}
+
+/* =================== MAIN RENDER =================== */
+function render(){
+  renderSeg();
+  const m=$("#main"); m.innerHTML="";
+  if(activeSeg==="overview") renderOverview();
+  else if(activeSeg==="itinerary") renderItinerary();
+  else if(activeSeg==="rides") renderRides();
+  else if(activeSeg==="info") renderInfo();
+  else if(activeSeg==="packing") renderPacking();
+  saveStore();
+}
+
+/* ---- INIT: load saved data, jump to today if we're mid-trip, then render ---- */
+(function init(){
+  loadStore();
+  if(_savedAssignment) assignment=_savedAssignment.slice();
+  if(_savedSoft) _savedSoft.forEach(i=>softFixed.add(i));
+  // auto-open to "today" if the current date falls within the trip (4–20 Sep 2026)
+  const now=new Date();
+  if(now.getFullYear()===2026 && now.getMonth()===8){
+    const d=now.getDate();
+    const idx=SLOTS.findIndex(s=>parseInt(s.num,10)===d);
+    if(idx>=0){ activeSeg="itinerary"; activeDay=idx; activeTab="plan"; }
+  }
+  render();
+})();
+</script>
+</body>
+</html>
